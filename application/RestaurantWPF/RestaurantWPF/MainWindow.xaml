@@ -57,10 +57,10 @@
         </StackPanel>
 
         <StackPanel Grid.Row="1" VerticalAlignment="Center" HorizontalAlignment="Center">
-            <Button Content="Foglalás" Style="{StaticResource RoundedButtonStyle}"/>
-            <Button Content="Rendelés" Style="{StaticResource RoundedButtonStyle}"/>
-            <Button Content="Számla" Style="{StaticResource RoundedButtonStyle}"/>
-            <Button Content="Kilépés" Style="{StaticResource RoundedButtonStyle}"/>
+            <Button x:Name="MainMenuFoglalas" Content="Foglalás" Click="MainMenuFoglalas_Click" Style="{StaticResource RoundedButtonStyle}"/>
+            <Button x:Name="MainMenuRendeles" Content="Rendelés" Click="MainMenuRendeles_Click" Style="{StaticResource RoundedButtonStyle}"/>
+            <Button x:Name="MainMenuSzamla" Content="Számla" Click="MainMenuSzamla_Click" Style="{StaticResource RoundedButtonStyle}"/>
+            <Button x:Name="MainMenuKilepes" Content="Kilépés" Click="MainMenuKilepes_Click" Style="{StaticResource RoundedButtonStyle}"/>
         </StackPanel>
     </Grid>
 </Window>

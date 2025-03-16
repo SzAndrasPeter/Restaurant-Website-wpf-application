@@ -20,5 +20,25 @@ namespace RestaurantWPF
         {
             InitializeComponent();
         }
+
+        private void MainMenuKilepes_Click(object sender, RoutedEventArgs e)
+        {
+            Environment.Exit(0);
+        }
+
+        private void MainMenuSzamla_Click(object sender, RoutedEventArgs e)
+        {
+
+        }
+
+        private void MainMenuRendeles_Click(object sender, RoutedEventArgs e)
+        {
+
+        }
+
+        private void MainMenuFoglalas_Click(object sender, RoutedEventArgs e)
+        {
+
+        }
     }
 }
