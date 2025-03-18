@@ -5,7 +5,7 @@
         xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
         xmlns:local="clr-namespace:RestaurantWPF"
         mc:Ignorable="d"
-        Title="Mici kifőzdéje" Width="1080" Height="720" MinWidth="400" MinHeight="500" WindowStartupLocation="CenterScreen">
+        Title="Mici kifőzdéje" Width="1080" Height="720" ResizeMode="NoResize" WindowStartupLocation="CenterScreen">
     <Window.Resources>
         <Style x:Key="RoundedButtonStyle" TargetType="Button">
             <Setter Property="Width" Value="200"/>
@@ -17,6 +17,7 @@
             <Setter Property="Foreground" Value="Gold"/>
             <Setter Property="BorderBrush" Value="Black"/>
             <Setter Property="Margin" Value="20"/>
+            <Setter Property="Cursor" Value="Hand"/>
             <Setter Property="Template">
                 <Setter.Value>
                     <ControlTemplate TargetType="Button">
@@ -60,7 +61,8 @@
             <Button x:Name="MainMenuFoglalas" Content="Foglalás" Click="MainMenuFoglalas_Click" Style="{StaticResource RoundedButtonStyle}"/>
             <Button x:Name="MainMenuRendeles" Content="Rendelés" Click="MainMenuRendeles_Click" Style="{StaticResource RoundedButtonStyle}"/>
             <Button x:Name="MainMenuSzamla" Content="Számla" Click="MainMenuSzamla_Click" Style="{StaticResource RoundedButtonStyle}"/>
-            <Button x:Name="MainMenuKilepes" Content="Kilépés" Click="MainMenuKilepes_Click" Style="{StaticResource RoundedButtonStyle}"/>
+            <Button x:Name="MainMenuKilepes" Content="Kilépés" Click="Close_Click" Style="{StaticResource RoundedButtonStyle}"/>
         </StackPanel>
+        
     </Grid>
 </Window>

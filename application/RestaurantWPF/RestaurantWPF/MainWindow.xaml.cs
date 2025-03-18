@@ -21,24 +21,33 @@ namespace RestaurantWPF
             InitializeComponent();
         }
 
-        private void MainMenuKilepes_Click(object sender, RoutedEventArgs e)
+        private void Close_Click(object sender, RoutedEventArgs e)
         {
-            Environment.Exit(0);
-        }
-
-        private void MainMenuSzamla_Click(object sender, RoutedEventArgs e)
-        {
-
-        }
-
-        private void MainMenuRendeles_Click(object sender, RoutedEventArgs e)
-        {
-
+            Close();
         }
 
         private void MainMenuFoglalas_Click(object sender, RoutedEventArgs e)
         {
+            this.Hide();
+            FoglalasWindow foglalasWindow = new FoglalasWindow();
+            foglalasWindow.ShowDialog();
+            this.Show();
+        }
 
+        private void MainMenuRendeles_Click(object sender, RoutedEventArgs e)
+        {
+            this.Hide();
+            RendelesWindow rendelesWindow = new RendelesWindow();
+            rendelesWindow.ShowDialog();
+            this.Show();
+        }
+
+        private void MainMenuSzamla_Click(object sender, RoutedEventArgs e)
+        {
+            this.Hide();
+            SzamlaWindow szamlaWindow = new SzamlaWindow();
+            szamlaWindow.ShowDialog();
+            this.Show();
         }
     }
 }

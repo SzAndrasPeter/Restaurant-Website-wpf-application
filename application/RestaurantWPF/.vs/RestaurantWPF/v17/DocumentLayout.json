@@ -7,8 +7,32 @@
       "RelativeMoniker": "D:0:0:{9B4BF08B-80A9-4B54-8F89-8EDF0B965C26}|RestaurantWPF\\RestaurantWPF.csproj|solutionrelative:restaurantwpf\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
+      "AbsoluteMoniker": "D:0:0:{9B4BF08B-80A9-4B54-8F89-8EDF0B965C26}|RestaurantWPF\\RestaurantWPF.csproj|d:\\github\\mici-restaurant\\application\\restaurantwpf\\restaurantwpf\\foglalaswindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9B4BF08B-80A9-4B54-8F89-8EDF0B965C26}|RestaurantWPF\\RestaurantWPF.csproj|solutionrelative:restaurantwpf\\foglalaswindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
       "AbsoluteMoniker": "D:0:0:{9B4BF08B-80A9-4B54-8F89-8EDF0B965C26}|RestaurantWPF\\RestaurantWPF.csproj|d:\\github\\mici-restaurant\\application\\restaurantwpf\\restaurantwpf\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
       "RelativeMoniker": "D:0:0:{9B4BF08B-80A9-4B54-8F89-8EDF0B965C26}|RestaurantWPF\\RestaurantWPF.csproj|solutionrelative:restaurantwpf\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9B4BF08B-80A9-4B54-8F89-8EDF0B965C26}|RestaurantWPF\\RestaurantWPF.csproj|d:\\github\\mici-restaurant\\application\\restaurantwpf\\restaurantwpf\\rendeleswindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{9B4BF08B-80A9-4B54-8F89-8EDF0B965C26}|RestaurantWPF\\RestaurantWPF.csproj|solutionrelative:restaurantwpf\\rendeleswindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9B4BF08B-80A9-4B54-8F89-8EDF0B965C26}|RestaurantWPF\\RestaurantWPF.csproj|d:\\github\\mici-restaurant\\application\\restaurantwpf\\restaurantwpf\\foglalaswindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{9B4BF08B-80A9-4B54-8F89-8EDF0B965C26}|RestaurantWPF\\RestaurantWPF.csproj|solutionrelative:restaurantwpf\\foglalaswindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9B4BF08B-80A9-4B54-8F89-8EDF0B965C26}|RestaurantWPF\\RestaurantWPF.csproj|d:\\github\\mici-restaurant\\application\\restaurantwpf\\restaurantwpf\\szamlawindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9B4BF08B-80A9-4B54-8F89-8EDF0B965C26}|RestaurantWPF\\RestaurantWPF.csproj|solutionrelative:restaurantwpf\\szamlawindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9B4BF08B-80A9-4B54-8F89-8EDF0B965C26}|RestaurantWPF\\RestaurantWPF.csproj|d:\\github\\mici-restaurant\\application\\restaurantwpf\\restaurantwpf\\szamlawindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{9B4BF08B-80A9-4B54-8F89-8EDF0B965C26}|RestaurantWPF\\RestaurantWPF.csproj|solutionrelative:restaurantwpf\\szamlawindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9B4BF08B-80A9-4B54-8F89-8EDF0B965C26}|RestaurantWPF\\RestaurantWPF.csproj|d:\\github\\mici-restaurant\\application\\restaurantwpf\\restaurantwpf\\rendeleswindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9B4BF08B-80A9-4B54-8F89-8EDF0B965C26}|RestaurantWPF\\RestaurantWPF.csproj|solutionrelative:restaurantwpf\\rendeleswindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{9B4BF08B-80A9-4B54-8F89-8EDF0B965C26}|RestaurantWPF\\RestaurantWPF.csproj|d:\\github\\mici-restaurant\\application\\restaurantwpf\\restaurantwpf\\assemblyinfo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
@@ -26,37 +50,48 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 3,
+          "SelectedChildIndex": 4,
           "Children": [
             {
               "$type": "Document",
-              "DocumentIndex": 3,
-              "Title": "Class1.cs",
-              "DocumentMoniker": "D:\\GitHub\\mici-restaurant\\application\\RestaurantWPF\\Restaurant_Lib\\Class1.cs",
-              "RelativeDocumentMoniker": "Restaurant_Lib\\Class1.cs",
-              "ToolTip": "D:\\GitHub\\mici-restaurant\\application\\RestaurantWPF\\Restaurant_Lib\\Class1.cs",
-              "RelativeToolTip": "Restaurant_Lib\\Class1.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "DocumentIndex": 5,
+              "Title": "SzamlaWindow.xaml.cs",
+              "DocumentMoniker": "D:\\GitHub\\mici-restaurant\\application\\RestaurantWPF\\RestaurantWPF\\SzamlaWindow.xaml.cs",
+              "RelativeDocumentMoniker": "RestaurantWPF\\SzamlaWindow.xaml.cs",
+              "ToolTip": "D:\\GitHub\\mici-restaurant\\application\\RestaurantWPF\\RestaurantWPF\\SzamlaWindow.xaml.cs",
+              "RelativeToolTip": "RestaurantWPF\\SzamlaWindow.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACMAAAAJAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-03-13T12:55:43.877Z",
+              "WhenOpened": "2025-03-18T16:50:19.596Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "RendelesWindow.xaml",
+              "DocumentMoniker": "D:\\GitHub\\mici-restaurant\\application\\RestaurantWPF\\RestaurantWPF\\RendelesWindow.xaml",
+              "RelativeDocumentMoniker": "RestaurantWPF\\RendelesWindow.xaml",
+              "ToolTip": "D:\\GitHub\\mici-restaurant\\application\\RestaurantWPF\\RestaurantWPF\\RendelesWindow.xaml",
+              "RelativeToolTip": "RestaurantWPF\\RendelesWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-03-18T16:49:55.113Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "FoglalasWindow.xaml",
+              "DocumentMoniker": "D:\\GitHub\\mici-restaurant\\application\\RestaurantWPF\\RestaurantWPF\\FoglalasWindow.xaml",
+              "RelativeDocumentMoniker": "RestaurantWPF\\FoglalasWindow.xaml",
+              "ToolTip": "D:\\GitHub\\mici-restaurant\\application\\RestaurantWPF\\RestaurantWPF\\FoglalasWindow.xaml",
+              "RelativeToolTip": "RestaurantWPF\\FoglalasWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-03-18T16:45:34.966Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
               "DocumentIndex": 2,
-              "Title": "AssemblyInfo.cs",
-              "DocumentMoniker": "D:\\GitHub\\mici-restaurant\\application\\RestaurantWPF\\RestaurantWPF\\AssemblyInfo.cs",
-              "RelativeDocumentMoniker": "RestaurantWPF\\AssemblyInfo.cs",
-              "ToolTip": "D:\\GitHub\\mici-restaurant\\application\\RestaurantWPF\\RestaurantWPF\\AssemblyInfo.cs",
-              "RelativeToolTip": "RestaurantWPF\\AssemblyInfo.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-03-13T12:53:07.458Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 1,
               "Title": "MainWindow.xaml",
               "DocumentMoniker": "D:\\GitHub\\mici-restaurant\\application\\RestaurantWPF\\RestaurantWPF\\MainWindow.xaml",
               "RelativeDocumentMoniker": "RestaurantWPF\\MainWindow.xaml",
@@ -74,10 +109,72 @@
               "RelativeDocumentMoniker": "RestaurantWPF\\MainWindow.xaml.cs",
               "ToolTip": "D:\\GitHub\\mici-restaurant\\application\\RestaurantWPF\\RestaurantWPF\\MainWindow.xaml.cs",
               "RelativeToolTip": "RestaurantWPF\\MainWindow.xaml.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAACoAAAAFAAAAAAAAAA==",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAADEAAAAYAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2025-03-13T12:52:49.067Z",
               "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "FoglalasWindow.xaml.cs",
+              "DocumentMoniker": "D:\\GitHub\\mici-restaurant\\application\\RestaurantWPF\\RestaurantWPF\\FoglalasWindow.xaml.cs",
+              "RelativeDocumentMoniker": "RestaurantWPF\\FoglalasWindow.xaml.cs",
+              "ToolTip": "D:\\GitHub\\mici-restaurant\\application\\RestaurantWPF\\RestaurantWPF\\FoglalasWindow.xaml.cs",
+              "RelativeToolTip": "RestaurantWPF\\FoglalasWindow.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABgAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-18T16:48:22.471Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "SzamlaWindow.xaml",
+              "DocumentMoniker": "D:\\GitHub\\mici-restaurant\\application\\RestaurantWPF\\RestaurantWPF\\SzamlaWindow.xaml",
+              "RelativeDocumentMoniker": "RestaurantWPF\\SzamlaWindow.xaml",
+              "ToolTip": "D:\\GitHub\\mici-restaurant\\application\\RestaurantWPF\\RestaurantWPF\\SzamlaWindow.xaml",
+              "RelativeToolTip": "RestaurantWPF\\SzamlaWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-03-18T16:50:05.846Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "RendelesWindow.xaml.cs",
+              "DocumentMoniker": "D:\\GitHub\\mici-restaurant\\application\\RestaurantWPF\\RestaurantWPF\\RendelesWindow.xaml.cs",
+              "RelativeDocumentMoniker": "RestaurantWPF\\RendelesWindow.xaml.cs",
+              "ToolTip": "D:\\GitHub\\mici-restaurant\\application\\RestaurantWPF\\RestaurantWPF\\RendelesWindow.xaml.cs",
+              "RelativeToolTip": "RestaurantWPF\\RendelesWindow.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABoAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-18T16:50:15.244Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "AssemblyInfo.cs",
+              "DocumentMoniker": "D:\\GitHub\\mici-restaurant\\application\\RestaurantWPF\\RestaurantWPF\\AssemblyInfo.cs",
+              "RelativeDocumentMoniker": "RestaurantWPF\\AssemblyInfo.cs",
+              "ToolTip": "D:\\GitHub\\mici-restaurant\\application\\RestaurantWPF\\RestaurantWPF\\AssemblyInfo.cs",
+              "RelativeToolTip": "RestaurantWPF\\AssemblyInfo.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-13T12:53:07.458Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Class1.cs",
+              "DocumentMoniker": "D:\\GitHub\\mici-restaurant\\application\\RestaurantWPF\\Restaurant_Lib\\Class1.cs",
+              "RelativeDocumentMoniker": "Restaurant_Lib\\Class1.cs",
+              "ToolTip": "D:\\GitHub\\mici-restaurant\\application\\RestaurantWPF\\Restaurant_Lib\\Class1.cs",
+              "RelativeToolTip": "Restaurant_Lib\\Class1.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-13T12:55:43.877Z"
             }
           ]
         }

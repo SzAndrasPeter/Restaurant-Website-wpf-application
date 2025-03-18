@@ -18,3 +18,9 @@ D:\GitHub\mici-restaurant\application\RestaurantWPF\RestaurantWPF\obj\Debug\net8
 D:\GitHub\mici-restaurant\application\RestaurantWPF\RestaurantWPF\obj\Debug\net8.0-windows\RestaurantWPF.pdb
 D:\GitHub\mici-restaurant\application\RestaurantWPF\RestaurantWPF\obj\Debug\net8.0-windows\RestaurantWPF.genruntimeconfig.cache
 D:\GitHub\mici-restaurant\application\RestaurantWPF\RestaurantWPF\obj\Debug\net8.0-windows\ref\RestaurantWPF.dll
+D:\GitHub\mici-restaurant\application\RestaurantWPF\RestaurantWPF\obj\Debug\net8.0-windows\FoglalasWindow.g.cs
+D:\GitHub\mici-restaurant\application\RestaurantWPF\RestaurantWPF\obj\Debug\net8.0-windows\FoglalasWindow.baml
+D:\GitHub\mici-restaurant\application\RestaurantWPF\RestaurantWPF\obj\Debug\net8.0-windows\RendelesWindow.g.cs
+D:\GitHub\mici-restaurant\application\RestaurantWPF\RestaurantWPF\obj\Debug\net8.0-windows\SzamlaWindow.g.cs
+D:\GitHub\mici-restaurant\application\RestaurantWPF\RestaurantWPF\obj\Debug\net8.0-windows\RendelesWindow.baml
+D:\GitHub\mici-restaurant\application\RestaurantWPF\RestaurantWPF\obj\Debug\net8.0-windows\SzamlaWindow.baml
