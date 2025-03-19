@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("Restaurant_Lib")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+c2867bccef87b5c4ff18b50e0005234b68dd19e6")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+a5f79d7dfbde635861f1aa4856ac27ebed59c445")]
 [assembly: System.Reflection.AssemblyProductAttribute("Restaurant_Lib")]
 [assembly: System.Reflection.AssemblyTitleAttribute("Restaurant_Lib")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

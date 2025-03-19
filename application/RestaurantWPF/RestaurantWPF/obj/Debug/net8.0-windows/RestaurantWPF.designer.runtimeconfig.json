@@ -12,12 +12,13 @@
       }
     ],
     "additionalProbingPaths": [
-      "C:\\Users\\Suli\\.dotnet\\store\\|arch|\\|tfm|",
-      "C:\\Users\\Suli\\.nuget\\packages",
+      "C:\\Users\\Jancsi\\.dotnet\\store\\|arch|\\|tfm|",
+      "C:\\Users\\Jancsi\\.nuget\\packages",
       "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
     ],
     "configProperties": {
       "System.Runtime.Serialization.EnableUnsafeBinaryFormatterSerialization": true,
+      "CSWINRT_USE_WINDOWS_UI_XAML_PROJECTIONS": false,
       "Microsoft.NETCore.DotNetHostPolicy.SetAppPaths": true
     }
   }

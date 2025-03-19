@@ -209,8 +209,8 @@
                 <ColumnDefinition Width="20"/>
             </Grid.ColumnDefinitions>
 
-            <TextBlock Text="© 2025 Mici kifőzdéje - All rights reserved" Grid.Row="1" Grid.Column="1" FontSize="18" Foreground="Gold" HorizontalAlignment="Center" VerticalAlignment="Center"/>
-            <TextBlock Text="Elérhetőségeink a weboldalon találhatóak!" Grid.Row="1" Grid.Column="3" FontSize="18" Foreground="Gold" HorizontalAlignment="Center" VerticalAlignment="Center"/>
+            <TextBlock Text="© 2025 Mici kifőzdéje - All rights reserved" Grid.Row="1" Grid.Column="1" FontSize="14" Foreground="Gold" HorizontalAlignment="Center" VerticalAlignment="Center"/>
+            <TextBlock Text="Elérhetőségeink a weboldalon találhatóak!" Grid.Row="1" Grid.Column="3" FontSize="14" Foreground="Gold" HorizontalAlignment="Center" VerticalAlignment="Center"/>
         </Grid>
     </StackPanel>
 </Window>
