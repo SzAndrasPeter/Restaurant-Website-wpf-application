@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("RestaurantWPF")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+a12a6a8cd647899c375aa134044362d9fff94f43")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+c2867bccef87b5c4ff18b50e0005234b68dd19e6")]
 [assembly: System.Reflection.AssemblyProductAttribute("RestaurantWPF")]
 [assembly: System.Reflection.AssemblyTitleAttribute("RestaurantWPF")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

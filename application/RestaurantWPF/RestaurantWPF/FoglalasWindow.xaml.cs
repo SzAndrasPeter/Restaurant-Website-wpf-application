@@ -19,9 +19,10 @@ namespace RestaurantWPF
         public FoglalasWindow()
         {
             InitializeComponent();
+            ReservationDatePicker.DisplayDateStart = DateTime.Today;
         }
 
-        private void BackToMain_Click(object sender, RoutedEventArgs e)
+        private void btn_foglalasKezdolap_Click(object sender, RoutedEventArgs e)
         {
             MainWindow mainWindow = Application.Current.MainWindow as MainWindow;
             if (mainWindow != null)
@@ -30,6 +31,11 @@ namespace RestaurantWPF
             }
 
             this.Close();
+        }
+
+        private void btn_foglalas_Click(object sender, RoutedEventArgs e)
+        {
+
         }
     }
 }
