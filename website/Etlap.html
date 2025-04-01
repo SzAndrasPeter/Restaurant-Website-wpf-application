@@ -1,99 +1,280 @@
 <!DOCTYPE html>
-<html lang="hu" class="h-full">
+<html lang="hu">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Mici Kifizetője - Éttermünk</title>
-    <!-- Tailwind CSS CDN -->
+    <title>Mici kifőzdéje - Étlap</title>
     <script src="https://cdn.tailwindcss.com"></script>
-    <!-- Font Awesome -->
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
     <style>
-        /* Extra biztosítás, hogy a footer alul maradjon */
-        body {
-            display: flex;
-            flex-direction: column;
-            min-height: 100vh;
+        .menu-category-title {
+            background: linear-gradient(to right, #6d1a1a, #9b2c2c);
         }
-        main {
-            flex: 1;
+        .menu-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 25px -5px rgba(0, 0, 0, 0.1);
         }
     </style>
 </head>
-<body class="h-full bg-amber-50 text-gray-800 flex flex-col">
-    <!-- Fejléc - bordeaux szín helyett deep red -->
-    <header class="bg-red-900 text-white shadow-lg">
+<body class="bg-amber-50 text-gray-800">
+    <header class="bg-red-900 text-white shadow-lg border-b-2 border-red-900">
         <div class="container mx-auto px-6 py-4">
-            <div class="flex justify-between items-center">
-                <div class="text-2xl font-bold">Mici Kifizetője</div>
-                <nav class="hidden md:flex space-x-8">
+            <div class="flex items-center">
+                <div class="w-24 flex-shrink-0">
+                    <img src="./forras/cici_logo_small.png" alt="Étterem logó" class="h-24">
+                </div>
+
+                <h1 class="text-3xl font-bold text-amber-200 font-serif text-center flex-grow px-4">
+                    Mici kifőzdéje - Étlap
+                </h1>
+
+                <nav class="hidden md:flex space-x-8 w-24 flex-shrink-0 justify-end">
                     <a href="index.html" class="hover:text-amber-200 font-medium">Kezdőlap</a>
                     <a href="etlap.html" class="hover:text-amber-200 font-medium">Étlap</a>
                     <a href="foglalasok.html" class="hover:text-amber-200 font-medium">Asztalfoglalás</a>
-                  </nav>
-                <div class="md:hidden">
+                </nav>
+
+                <div class="md:hidden flex-shrink-0">
                     <button class="mobile-menu-button">
                         <i class="fas fa-bars text-2xl"></i>
                     </button>
                 </div>
             </div>
         </div>
-    </header>
+      </header>
 
-    <!-- Foglalási űrlap -->
-    <main class="flex-grow container mx-auto px-6 py-12">
-        <div class="max-w-md mx-auto bg-white p-8 rounded-lg shadow-md">
-            <h1 class="text-2xl font-bold mb-6 text-red-900">Asztalfoglalás</h1>
-            
-            <form>
-                <div class="mb-4">
-                    <label class="block text-gray-600 mb-2">Email cím</label>
-                    <input type="email" class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-green-800 focus:border-transparent" placeholder="pelda@gmail.com">
+    <main class="container mx-auto px-6 py-12">
+        <section class="mb-16">
+            <div class="menu-category-title text-white px-6 py-3 rounded-t-lg mb-6">
+                <h2 class="text-2xl font-bold">Kenyérlángosok</h2>
+            </div>
+            <div class="grid md:grid-cols-3 gap-6">
+                <div class="menu-card bg-white rounded-lg shadow-md border-2 border-red-900 overflow-hidden transition duration-300">
+                    <img src="./forras/etlap/sonkas.jpg" alt="Sonkás kenyérlángos" class="w-full h-48 object-cover">
+                    <div class="p-6">
+                        <div class="flex justify-between items-start mb-2">
+                            <h3 class="text-xl font-bold">Sonkás kenyérlángos</h3>
+                            <span class="text-lg font-bold text-red-900">600 Ft</span>
+                        </div>
+                        <p class="text-gray-600">Friss sonkával, tejföllel és vöröshagymával</p>
+                    </div>
                 </div>
-                
-                <div class="mb-4">
-                    <label class="block text-gray-600 mb-2">Válasszon dátumot!</label>
-                    <input type="date" class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-green-800 focus:border-transparent">
+
+                <div class="menu-card bg-white rounded-lg shadow-md border-2 border-red-900 overflow-hidden transition duration-300">
+                    <img src="./forras/etlap/juhturos.jpg" alt="Juhtúrós kenyérlángos" class="w-full h-48 object-cover">
+                    <div class="p-6">
+                        <div class="flex justify-between items-start mb-2">
+                            <h3 class="text-xl font-bold">Juhtúrós kenyérlángos</h3>
+                            <span class="text-lg font-bold text-red-900">800 Ft</span>
+                        </div>
+                        <p class="text-gray-600">Házi juhtúróval és füstölt szalonnával</p>
+                    </div>
                 </div>
-                
-                <div class="mb-4">
-                    <label class="block text-gray-600 mb-2">Válasszon időpontot!</label>
-                    <input type="time" class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-green-800 focus:border-transparent">
+
+                <div class="menu-card bg-white rounded-lg shadow-md border-2 border-red-900 overflow-hidden transition duration-300">
+                    <img src="./forras/etlap/szalonnas.jpeg" alt="Szalonnás kenyérlángos" class="w-full h-48 object-cover">
+                    <div class="p-6">
+                        <div class="flex justify-between items-start mb-2">
+                            <h3 class="text-xl font-bold">Szalonnás kenyérlángos</h3>
+                            <span class="text-lg font-bold text-red-900">750 Ft</span>
+                        </div>
+                        <p class="text-gray-600">Ropogósra sütött szalonnával és tejföllel</p>
+                    </div>
                 </div>
-                
-                <div class="mb-6">
-                    <label class="block text-gray-600 mb-2">Hány főre?</label>
-                    <select class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-green-800 focus:border-transparent">
-                        <option>1 fő</option>
-                        <option>2 fő</option>
-                        <option>3 fő</option>
-                        <option>4 fő</option>
-                        <option>5+ fő</option>
-                    </select>
+            </div>
+        </section>
+
+        <section class="mb-16">
+            <div class="menu-category-title text-white px-6 py-3 rounded-t-lg mb-6">
+                <h2 class="text-2xl font-bold">Előételek</h2>
+            </div>
+            <div class="grid md:grid-cols-3 gap-6">
+                <div class="menu-card bg-white rounded-lg shadow-md border-2 border-red-900 overflow-hidden transition duration-300">
+                    <img src="./forras/etlap/hortobagyi.jpg" alt="Hortobágyi palacsinta" class="w-full h-48 object-cover">
+                    <div class="p-6">
+                        <div class="flex justify-between items-start mb-2">
+                            <h3 class="text-xl font-bold">Hortobágyi palacsinta</h3>
+                            <span class="text-lg font-bold text-red-900">950 Ft</span>
+                        </div>
+                        <p class="text-gray-600">Darált hússal töltve, tejfölös paprika mártással</p>
+                    </div>
                 </div>
-                
-                <button type="submit" class="w-full bg-green-900 text-white py-3 rounded-lg font-bold hover:bg-green-800 transition duration-300">
-                    Foglalás véglegesítése
-                </button>
-            </form>
-        </div>
+
+                <div class="menu-card bg-white rounded-lg shadow-md border-2 border-red-900 overflow-hidden transition duration-300">
+                    <img src="./forras/etlap/velos.jpg" alt="Velős pirítós" class="w-full h-48 object-cover">
+                    <div class="p-6">
+                        <div class="flex justify-between items-start mb-2">
+                            <h3 class="text-xl font-bold">Velős pirítós</h3>
+                            <span class="text-lg font-bold text-red-900">750 Ft</span>
+                        </div>
+                        <p class="text-gray-600">Friss vajas pirítós vöröshagymás velővel</p>
+                    </div>
+                </div>
+
+                <div class="menu-card bg-white rounded-lg shadow-md border-2 border-red-900 overflow-hidden transition duration-300">
+                    <img src="./forras/etlap/libamaj.jpg" alt="Hideg libamáj" class="w-full h-48 object-cover">
+                    <div class="p-6">
+                        <div class="flex justify-between items-start mb-2">
+                            <h3 class="text-xl font-bold">Hideg libamáj</h3>
+                            <span class="text-lg font-bold text-red-900">900 Ft</span>
+                        </div>
+                        <p class="text-gray-600">Zsírjában, vöröshagymával és friss kenyérrel</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="mb-16">
+            <div class="menu-category-title text-white px-6 py-3 rounded-t-lg mb-6">
+                <h2 class="text-2xl font-bold">Levesek</h2>
+            </div>
+            <div class="grid md:grid-cols-3 gap-6">
+                <div class="menu-card bg-white rounded-lg shadow-md border-2 border-red-900 overflow-hidden transition duration-300">
+                    <img src="./forras/etlap/fokhagyma.webp" alt="Fokhagymakrém leves" class="w-full h-48 object-cover">
+                    <div class="p-6">
+                        <div class="flex justify-between items-start mb-2">
+                            <h3 class="text-xl font-bold">Fokhagymakrém leves</h3>
+                            <span class="text-lg font-bold text-red-900">1000 Ft</span>
+                        </div>
+                        <p class="text-gray-600">Friss fokhagymából, pirított zsemlekockával</p>
+                    </div>
+                </div>
+
+                <div class="menu-card bg-white rounded-lg shadow-md border-2 border-red-900 overflow-hidden transition duration-300">
+                    <img src="./forras/etlap/csirkeleves.jpg" alt="Csirke húsleves" class="w-full h-48 object-cover">
+                    <div class="p-6">
+                        <div class="flex justify-between items-start mb-2">
+                            <h3 class="text-xl font-bold">Csirke húsleves</h3>
+                            <span class="text-lg font-bold text-red-900">750 Ft</span>
+                        </div>
+                        <p class="text-gray-600">Házi tésztával és friss zöldségekkel</p>
+                    </div>
+                </div>
+
+                <div class="menu-card bg-white rounded-lg shadow-md border-2 border-red-900 overflow-hidden transition duration-300">
+                    <img src="./forras/etlap/kaposztaleves.jpg" alt="Káposztaleves" class="w-full h-48 object-cover">
+                    <div class="p-6">
+                        <div class="flex justify-between items-start mb-2">
+                            <h3 class="text-xl font-bold">Káposztaleves</h3>
+                            <span class="text-lg font-bold text-red-900">800 Ft</span>
+                        </div>
+                        <p class="text-gray-600">Sertéshússal és füstölt szalonnával</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="mb-16">
+            <div class="menu-category-title text-white px-6 py-3 rounded-t-lg mb-6">
+                <h2 class="text-2xl font-bold">Főételek</h2>
+            </div>
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
+                <div class="menu-card bg-white rounded-lg shadow-md border-2 border-red-900 overflow-hidden transition duration-300">
+                    <img src="./forras/etlap/paprikascsirke.jpg" alt="Paprikás csirke" class="w-full h-48 object-cover">
+                    <div class="p-6">
+                        <div class="flex justify-between items-start mb-2">
+                            <h3 class="text-xl font-bold">Paprikás csirke</h3>
+                            <span class="text-lg font-bold text-red-900">3100 Ft</span>
+                        </div>
+                        <p class="text-gray-600">Vajas nokedlivel, tejföllel</p>
+                    </div>
+                </div>
+
+                <div class="menu-card bg-white rounded-lg shadow-md border-2 border-red-900 overflow-hidden transition duration-300">
+                    <img src="./forras/etlap/borzaska.jpg" alt="Mátrai Borzaska" class="w-full h-48 object-cover">
+                    <div class="p-6">
+                        <div class="flex justify-between items-start mb-2">
+                            <h3 class="text-xl font-bold">Mátrai Borzaska</h3>
+                            <span class="text-lg font-bold text-red-900">2800 Ft</span>
+                        </div>
+                        <p class="text-gray-600">Rizibizivel, savanyú uborkával</p>
+                    </div>
+                </div>
+
+                <div class="menu-card bg-white rounded-lg shadow-md border-2 border-red-900 overflow-hidden transition duration-300">
+                    <img src="./forras/etlap/marhasult.jpg" alt="Marhasült" class="w-full h-48 object-cover">
+                    <div class="p-6">
+                        <div class="flex justify-between items-start mb-2">
+                            <h3 class="text-xl font-bold">Marhasült</h3>
+                            <span class="text-lg font-bold text-red-900">3450 Ft</span>
+                        </div>
+                        <p class="text-gray-600">Csípős lecsóval és steak burgonyával</p>
+                    </div>
+                </div>
+
+                <div class="menu-card bg-white rounded-lg shadow-md border-2 border-red-900 overflow-hidden transition duration-300">
+                    <img src="./forras/etlap/marhapori.jpg" alt="Marhapörkölt" class="w-full h-48 object-cover">
+                    <div class="p-6">
+                        <div class="flex justify-between items-start mb-2">
+                            <h3 class="text-xl font-bold">Marhapörkölt</h3>
+                            <span class="text-lg font-bold text-red-900">2900 Ft</span>
+                        </div>
+                        <p class="text-gray-600">Tarhonyával, savanyúsággal</p>
+                    </div>
+                </div>
+
+                <div class="menu-card bg-white rounded-lg shadow-md border-2 border-red-900 overflow-hidden transition duration-300">
+                    <img src="./forras/vadasmartas.png" alt="Sült szarvasmarhaszelet" class="w-full h-48 object-cover">
+                    <div class="p-6">
+                        <div class="flex justify-between items-start mb-2">
+                            <h3 class="text-xl font-bold">Sült szarvasmarhaszelet</h3>
+                            <span class="text-lg font-bold text-red-900">4000 Ft</span>
+                        </div>
+                        <p class="text-gray-600">Galuskával, vadas szósszal</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="mb-16">
+            <div class="menu-category-title text-white px-6 py-3 rounded-t-lg mb-6">
+                <h2 class="text-2xl font-bold">Desszertek</h2>
+            </div>
+            <div class="grid md:grid-cols-3 gap-6">
+                <div class="menu-card bg-white rounded-lg shadow-md border-2 border-red-900 overflow-hidden transition duration-300">
+                    <img src="./forras/etlap/turos.jpg" alt="Rákóczi-túrós" class="w-full h-48 object-cover">
+                    <div class="p-6">
+                        <div class="flex justify-between items-start mb-2">
+                            <h3 class="text-xl font-bold">Rákóczi-túrós</h3>
+                            <span class="text-lg font-bold text-red-900">1200 Ft</span>
+                        </div>
+                        <p class="text-gray-600">Házi készítésű túróval és mazsolával</p>
+                    </div>
+                </div>
+
+                <div class="menu-card bg-white rounded-lg shadow-md border-2 border-red-900 overflow-hidden transition duration-300">
+                    <img src="./forras/etlap/somloi.webp" alt="Somlói galuska" class="w-full h-48 object-cover">
+                    <div class="p-6">
+                        <div class="flex justify-between items-start mb-2">
+                            <h3 class="text-xl font-bold">Somlói galuska</h3>
+                            <span class="text-lg font-bold text-red-900">1100 Ft</span>
+                        </div>
+                        <p class="text-gray-600">Vaníliás, csokis és diós piskótával</p>
+                    </div>
+                </div>
+
+                <div class="menu-card bg-white rounded-lg shadow-md border-2 border-red-900 overflow-hidden transition duration-300">
+                    <img src="./forras/etlap/szilvasgomboc.jpeg" alt="Szilvásgombóc" class="w-full h-48 object-cover">
+                    <div class="p-6">
+                        <div class="flex justify-between items-start mb-2">
+                            <h3 class="text-xl font-bold">Szilvásgombóc</h3>
+                            <span class="text-lg font-bold text-red-900">950 Ft</span>
+                        </div>
+                        <p class="text-gray-600">Porcukorral (3 db)</p>
+                    </div>
+                </div>
+            </div>
+        </section>
     </main>
 
-    <!-- Lábléc - mindig alul -->
-    <footer class="bg-red-900 text-white py-8 mt-auto">
-        <div class="container mx-auto px-6 text-center">
-            <p class="mb-2">© 2025 Mici kifizetője - All rights reserved</p>
-            <p class="text-gray-300 text-sm">Elérhetőségeink a weboldalon találhatóak!</p>
+    <!-- Lábléc -->
+    <footer class="bg-red-900 text-white py-8 border-t-2 border-red-900">
+        <div class="container mx-auto px-6">
+            <div class="text-center">
+                <p>&copy; 2025 Mici kifőzdéje. Minden jog fenntartva.</p>
+            </div>
         </div>
     </footer>
 
-    <script>
-        // Mobil menü kezelése
-        document.querySelector('.mobile-menu-button').addEventListener('click', function() {
-            const nav = document.querySelector('nav');
-            nav.classList.toggle('hidden');
-            nav.classList.toggle('flex');
-        });
-    </script>
 </body>
 </html>

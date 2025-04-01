@@ -1,103 +1,211 @@
 <!DOCTYPE html>
 <html lang="hu">
+
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Étterem Neve - Finom Ételek, Kiváló Hangulat</title>
-    <script src="https://cdn.tailwindcss.com"></script>
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mici kifőzdéje</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script src="./forras/slideshow.js"></script>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+  <style>
+    .slideshow-container {
+      position: relative;
+      width: 100%;
+      height: 64vh;
+      max-height: 600px;
+      overflow: hidden;
+    }
+    
+    .slide {
+      position: absolute;
+      width: 100%;
+      height: 100%;
+      opacity: 0;
+      transition: opacity 1s ease-in-out;
+      background-size: cover;
+      background-position: center;
+    }
+    
+    .slide.active {
+      opacity: 1;
+    }
+    
+    .slide-content {
+      position: absolute;
+      bottom: 40px;
+      left: 0;
+      right: 0;
+      text-align: center;
+      color: white;
+      background-color: rgba(109, 26, 26, 0.7);
+      padding: 20px;
+      max-width: 80%;
+      margin: 0 auto;
+      border-radius: 8px;
+    }
+    
+    @media (max-width: 768px) {
+      .slideshow-container {
+        height: 40vh;
+      }
+    }
+  </style>
 </head>
+
 <body class="h-full bg-amber-50 text-gray-800 flex flex-col">
-    <!-- Fejléc -->
-    <header class="bg-red-900 text-white shadow-lg border-b-2 border-red-900">
-        <div class="container mx-auto px-6 py-4">
-            <div class="flex justify-between items-center">
-                <!-- Logó -->
-                <div class="flex items-center">
-                    <img src="logo.png" alt="Étterem logó" class="h-12">
-                </div>
-                
-                <!-- Navigáció -->
-                <nav class="hidden md:flex space-x-8">
-                  <a href="index.html" class="hover:text-amber-200 font-medium">Kezdőlap</a>
-                  <a href="etlap.html" class="hover:text-amber-200 font-medium">Étlap</a>
-                  <a href="foglalasok.html" class="hover:text-amber-200 font-medium">Asztalfoglalás</a>
-                </nav>
+  <header class="bg-red-900 text-white shadow-lg border-b-2 border-red-900">
+    <div class="container mx-auto px-6 py-4">
+        <div class="flex items-center">
+            <div class="w-24 flex-shrink-0">
+                <img src="./forras/cici_logo_small.png" alt="Étterem logó" class="h-24">
+            </div>
+
+            <h1 class="text-3xl font-bold text-amber-200 font-serif text-center flex-grow px-4">
+                Mici kifőzdéje
+            </h1>
+
+            <nav class="hidden md:flex space-x-8 w-24 flex-shrink-0 justify-end">
+                <a href="index.html" class="hover:text-amber-200 font-medium">Kezdőlap</a>
+                <a href="etlap.html" class="hover:text-amber-200 font-medium">Étlap</a>
+                <a href="foglalasok.html" class="hover:text-amber-200 font-medium">Asztalfoglalás</a>
+            </nav>
+
+            <div class="md:hidden flex-shrink-0">
+                <button class="mobile-menu-button">
+                    <i class="fas fa-bars text-2xl"></i>
+                </button>
             </div>
         </div>
-    </header>
+    </div>
+  </header>
+  <section class="slideshow-container border-b-2 border-red-900">
+    <div class="slide active" style="background-image: url('./forras/thumbnail.png');">
+      <div class="slide-content">
+        <h2 class="text-2xl md:text-3xl font-bold mb-2">Fantasztikus ízek</h2>
+        <p class="text-lg">Próbálja ki séfünk különlegességeit!</p>
+      </div>
+    </div>
 
-    <!-- Fő tartalom -->
-    <main class="flex-grow">
-        <!-- Képváltó (Slideshow) -->
-        <section class="relative">
-            <div class="h-64 md:h-96 bg-gray-300 flex items-center justify-center border-b-2 border-red-900">
-                <p class="text-2xl text-gray-600">Képváltó terület</p>
-            </div>
-        </section>
+    <div class="slide" style="background-image: url('./forras/vendeglo.jpg');">
+      <div class="slide-content">
+        <h2 class="text-2xl md:text-3xl font-bold mb-2">Hagyományos receptek</h2>
+        <p class="text-lg">Igazi hazai ízek</p>
+      </div>
+    </div>
+    
 
-        <!-- Tartalmi blokkok -->
-        <div class="container mx-auto px-6 py-12">
-            <div class="grid md:grid-cols-3 gap-8 mb-12">
-                <!-- Foglalás és információk -->
-                <div class="bg-amber-50 p-6 rounded-lg shadow-md border-2 border-red-900">
-                    <h2 class="text-xl font-bold mb-6 text-red-900">Asztalfoglalás</h2>
-                    <p class="mb-4 text-gray-700">Foglaljon asztalt gyorsan és egyszerűen online.</p>
-                    <a href="#reservation" class="bg-red-900 text-white px-4 py-2 rounded hover:bg-red-700 transition">Foglalás most</a>
-                </div>
-                
-                <!-- Bemutatkozás -->
-                <div class="bg-amber-50 p-6 rounded-lg shadow-md border-2 border-red-900">
-                    <h2 class="text-xl font-bold mb-4 text-red-900">Bemutatkozás</h2>
-                    <p class="text-gray-700">Hagyományos ízek, modern megközelítésben. Családi vendéglátás 20 éve.</p>
-                </div>
-                
-                <!-- Nyitvatartás -->
-                <div class="bg-amber-50 p-6 rounded-lg shadow-md border-2 border-red-900">
-                    <h2 class="text-xl font-bold mb-4 text-red-900">Nyitvatartás</h2>
-                    <ul class="space-y-2 text-gray-700">
-                        <li>Hétfő-Péntek: 11:00-22:00</li>
-                        <li>Szombat: 12:00-23:00</li>
-                        <li>Vasárnap: 12:00-21:00</li>
-                    </ul>
-                </div>
-            </div>
-            
-            <!-- Kiemelt ajánlat + étlap link -->
-            <div class="bg-amber-50 p-6 rounded-lg mb-8 border-2 border-red-900 shadow-md">
-              <div class="flex flex-col md:flex-row gap-6 items-center">
-                <!-- Szöveges rész -->
-                <div class="md:w-1/2">
-                  <h2 class="text-2xl font-bold text-red-900 mb-2">Mici séf ajánlata</h2>
-                  <p class="mb-4 text-gray-700">Sült szarvasmarkaszelet galuskával, vadas szósszal <span class="font-bold text-red-900">4.990 Ft</span></p>
-                  <a href="#menu" class="text-red-900 hover:text-red-700 font-medium">Étlap →</a>
-                </div>
-                
-                <div class="md:w-1/2 flex justify-end">
-                  <img src="./forras/vadasmartas.png" 
-                       class="rounded-lg border-2 border-red-900 w-full max-w-xs h-48 object-cover shadow-sm ml-auto">
-                </div>
+    <div class="slide" style="background-image: url('./forras/etterem.jpg');">
+      <div class="slide-content">
+        <h2 class="text-2xl md:text-3xl font-bold mb-2">Kényelmes környezet</h2>
+        <p class="text-lg">Mintha otthon lennél</p>
+      </div>
+    </div>
+
+    <button class="absolute left-4 top-1/2 transform -translate-y-1/2 bg-black bg-opacity-50 text-white p-2 rounded-full">
+      <i class="fas fa-chevron-left text-xl"></i>
+    </button>
+    <button class="absolute right-4 top-1/2 transform -translate-y-1/2 bg-black bg-opacity-50 text-white p-2 rounded-full">
+      <i class="fas fa-chevron-right text-xl"></i>
+    </button>
+  </section>
+
+  <main class="flex-grow">
+    <div class="container mx-auto px-6 py-12">
+      <div class="grid md:grid-cols-3 gap-8 mb-12">
+        <div class="bg-amber-50 p-6 rounded-lg shadow-md border-2 border-red-900">
+          <h2 class="text-xl font-bold mb-6 text-red-900">Asztalfoglalás és lemondás</h2>
+          <p class="mb-4 text-gray-700 text-lg">Foglaljon asztalt gyorsan és egyszerűen online.</p>
+          <div class="text-lg text-gray-600 mb-4">
+            <p><i class="fas fa-info-circle text-red-900 mr-2"></i> Kérjük, legalább 15 perccel korábban érkezzen!</p>
+            <p><i class="fas fa-info-circle text-red-900 mr-2"></i> Foglalását 30 percig tartjuk fenn.</p>
+          </div>
+          <a href="foglalasok.html" class="bg-red-900 text-white px-4 py-2 rounded hover:bg-red-700 transition">Foglalás
+            most</a>
+        </div>
+
+        <div class="bg-amber-50 p-6 rounded-lg shadow-md border-2 border-red-900">
+          <h2 class="text-xl font-bold mb-4 text-red-900">Bemutatkozás</h2>
+          <div class="space-y-4 text-gray-700">
+            <p>Üdvözöljük <span class="font-semibold text-red-900">Mici kifőzdéjében</span>, ahol a hagyományos magyar
+              ízek találkoznak a modern gasztronómiával!</p>
+            <div class="flex items-start">
+              <div class="mr-4 text-red-900">
+                <i class="fas fa-seedling text-xl"></i>
+              </div>
+              <div>
+                <h3 class="font-semibold">Friss alapanyagok</h3>
+                <p>Mindennap a piacról szerezzük be zöldségeinket, és helyi termelőktől a húsokat.</p>
               </div>
             </div>
-            
-            <!-- További információk -->
-            <div class="bg-amber-50 p-6 rounded-lg shadow-md border-2 border-red-900">
-                <h2 class="text-xl font-bold mb-4 text-red-900">Információk</h2>
-                <p class="text-gray-700"><b>Cím:</b> 1234 Budapest, Csengeri 120.</p>
-                <p class="text-gray-700"><b>Telefon:</b> +36 1 234 5678</p>
-                <p class="text-gray-700"><b>Email:</b> micinfo@etterem.hu</p>
-            </div>
-        </div>
-    </main>
 
-    <!-- Lábléc -->
-    <footer class="bg-red-900 text-white py-8 border-t-2 border-red-900">
-        <div class="container mx-auto px-6">
-            <div class="text-center">
-                <p>&copy; 2023 Étterem Neve. Minden jog fenntartva.</p>
+            <div class="flex items-start">
+              <div class="mr-4 text-red-900">
+                <i class="fas fa-home text-xl"></i>
+              </div>
+              <div>
+                <h3 class="font-semibold">Családi hangulat</h3>
+                <p>Olyan légkört teremtünk, mintha otthon lennél - meleg, barátságos és kényelmes.</p>
+              </div>
             </div>
+
+            <p class="pt-2 italic">"Az étel nem csak táplálék, hanem élmény is legyen!"<br>- Mici séf</p>
+          </div>
         </div>
-    </footer>
+
+        <div class="bg-amber-50 p-6 rounded-lg shadow-md border-2 border-red-900">
+          <h2 class="text-xl font-bold mb-4 text-red-900">Nyitvatartás és egyéb információk</h2>
+          <ul class="space-y-2 text-gray-700 mb-4">
+            <li>Hétfő-Péntek: 11:00-22:00</li>
+            <li>Szombat: 12:00-23:00</li>
+            <li>Vasárnap: 12:00-21:00</li>
+          </ul>
+          <div class="text-lg text-gray-600">
+            <p><i class="fas fa-exclamation-triangle text-red-900 mr-2"></i> Állatokat nem lehet behozni</p>
+            <p><i class="fas fa-exclamation-triangle text-red-900 mr-2"></i> 18 év alatt nem szolgálunk ki alkoholt</p>
+            <p><i class="fas fa-exclamation-triangle text-red-900 mr-2"></i> Utolsó rendelés 21:30-kor</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="grid md:grid-cols-2 gap-8 mb-12">
+        <div class="bg-amber-50 p-6 rounded-lg border-2 border-red-900 shadow-md">
+          <div class="flex flex-col md:flex-row gap-6 items-center">
+            <div class="md:w-1/2">
+              <h2 class="text-2xl font-bold text-red-900 mb-2">Mici séf ajánlata</h2>
+              <p class="mb-4 text-gray-700">Sült szarvasmarkaszelet galuskával, vadas szósszal <span
+                  class="font-bold text-red-900">4.990 Ft</span></p>
+              <a href="etlap.html" class="text-red-900 hover:text-red-700 font-medium">Étlap →</a>
+            </div>
+            <div class="md:w-1/2 flex justify-end">
+              <img src="./forras/vadasmartas.png"
+                class="rounded-lg border-2 border-red-900 w-full max-w-xs h-48 object-cover shadow-sm ml-auto">
+            </div>
+          </div>
+        </div>
+
+        <div class="bg-amber-50 p-6 rounded-lg shadow-md border-2 border-red-900">
+          <h2 class="text-xl font-bold mb-4 text-red-900">Elérhetőség</h2>
+          <div class="space-y-3 text-gray-700">
+            <p><i class="fas fa-map-marker-alt text-red-900 mr-3"></i> <b>Cím:</b> 1234 Budapest, Csengeri 120.</p>
+            <p><i class="fas fa-phone text-red-900 mr-3"></i> <b>Telefon:</b> +36 1 234 5678</p>
+            <p><i class="fas fa-envelope text-red-900 mr-3"></i> <b>Email:</b> micinfo@etterem.hu</p>
+            <p><i class="fas fa-car text-red-900 mr-3"></i> <b>Parkolás:</b> Utcai parkoló a környéken</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <footer class="bg-red-900 text-white py-8 border-t-2 border-red-900">
+    <div class="container mx-auto px-6">
+      <div class="text-center">
+        <p>&copy; 2025 Mici kifőzdéje. Minden jog fenntartva.</p>
+      </div>
+    </div>
+  </footer>
+
 
 </body>
+
 </html>

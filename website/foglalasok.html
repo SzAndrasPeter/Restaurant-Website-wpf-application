@@ -20,55 +20,70 @@
     </style>
 </head>
 <body class="h-full bg-amber-50 text-gray-800 flex flex-col">
-    <!-- Fejléc - ugyanolyan magas mint a főoldalon -->
-    <header class="bg-red-900 text-white shadow-lg py-6">  <!-- py-6 helyett py-4 volt eredetileg -->
-        <div class="container mx-auto px-6">
-            <div class="flex justify-between items-center">
-                <div class="text-2xl font-bold">Mici kifőzdéje - Asztalfoglalás</div>
-                <nav class="hidden md:flex space-x-8">
+    <header class="bg-red-900 text-white shadow-lg border-b-2 border-red-900">
+        <div class="container mx-auto px-6 py-4">
+            <div class="flex items-center">
+                <div class="w-24 flex-shrink-0">
+                    <img src="./forras/cici_logo_small.png" alt="Étterem logó" class="h-24">
+                </div>
+
+                <h1 class="text-3xl font-bold text-amber-200 font-serif text-center flex-grow px-4">
+                    Mici kifőzdéje - Foglalás
+                </h1>
+
+                <nav class="hidden md:flex space-x-8 w-24 flex-shrink-0 justify-end">
                     <a href="index.html" class="hover:text-amber-200 font-medium">Kezdőlap</a>
                     <a href="etlap.html" class="hover:text-amber-200 font-medium">Étlap</a>
                     <a href="foglalasok.html" class="hover:text-amber-200 font-medium">Asztalfoglalás</a>
                 </nav>
-                <div class="md:hidden">
+
+                <div class="md:hidden flex-shrink-0">
                     <button class="mobile-menu-button">
                         <i class="fas fa-bars text-2xl"></i>
                     </button>
                 </div>
             </div>
         </div>
-    </header>
+      </header>
 
-    <!-- Foglalási űrlap -->
     <main class="flex-grow container mx-auto px-6 py-12">
         <div class="max-w-md mx-auto bg-white p-8 rounded-lg shadow-md">
             <h1 class="text-2xl font-bold mb-6 text-red-900">Asztalfoglalás</h1>
             
             <form>
                 <div class="mb-4">
-                    <label class="block text-gray-600 mb-2">Email cím</label>
-                    <input type="email" class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-green-800 focus:border-transparent" placeholder="pelda@gmail.com">
+                    <label class="block text-gray-600 mb-2">Név*</label>
+                    <input type="text" class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-green-800 focus:border-transparent" required>
                 </div>
                 
                 <div class="mb-4">
-                    <label class="block text-gray-600 mb-2">Válasszon dátumot!</label>
-                    <input type="date" class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-green-800 focus:border-transparent">
+                    <label class="block text-gray-600 mb-2">Email cím*</label>
+                    <input type="email" class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-green-800 focus:border-transparent" placeholder="pelda@gmail.com" required>
                 </div>
                 
                 <div class="mb-4">
-                    <label class="block text-gray-600 mb-2">Válasszon időpontot!</label>
-                    <input type="time" class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-green-800 focus:border-transparent">
+                    <label class="block text-gray-600 mb-2">Telefonszám*</label>
+                    <input type="tel" class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-green-800 focus:border-transparent" placeholder="+36 20 123 4567" required>
+                </div>
+                
+                <div class="mb-4">
+                    <label class="block text-gray-600 mb-2">Válasszon dátumot!*</label>
+                    <input type="date" id="foglalas-datum" class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-green-800 focus:border-transparent" required>
+                </div>
+                
+                <div class="mb-4">
+                    <label class="block text-gray-600 mb-2">Válasszon időpontot!*</label>
+                    <input type="time" class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-green-800 focus:border-transparent" required>
                 </div>
                 
                 <div class="mb-6">
-                    <label class="block text-gray-600 mb-2">Hány főre?</label>
-                    <select class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-green-800 focus:border-transparent">
-                        <option>1 fő</option>
-                        <option>2 fő</option>
-                        <option>3 fő</option>
-                        <option>4 fő</option>
-                        <option>5+ fő</option>
-                    </select>
+                    <label class="block text-gray-600 mb-2">Hány főre?*</label>
+                    <input type="number" min="1" max="20" class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-green-800 focus:border-transparent" placeholder="Pl.: 4" required>
+                </div>
+                
+                <div class="mb-6 text-sm text-gray-600">
+                    <p><i class="fas fa-info-circle text-red-900 mr-2"></i> Kérjük, legalább 15 perccel korábban érkezzen!</p>
+                    <p><i class="fas fa-info-circle text-red-900 mr-2"></i> Foglalását 30 percig tartjuk fenn.</p>
                 </div>
                 
                 <button type="submit" class="w-full bg-green-900 text-white py-3 rounded-lg font-bold hover:bg-green-800 transition duration-300">
@@ -78,7 +93,6 @@
         </div>
     </main>
 
-    <!-- Lábléc -->
     <footer class="bg-red-900 text-white py-8 mt-auto">
         <div class="container mx-auto px-6 text-center">
             <p class="mb-2">© 2025 Mici kifőzdéje - All rights reserved</p>
@@ -86,4 +100,31 @@
     </footer>
 
 </body>
+<script>
+
+
+    document.addEventListener('DOMContentLoaded', function() {
+    const datumInput = document.getElementById('foglalas-datum');
+
+    const maiDatum = new Date();
+
+    const ev = maiDatum.getFullYear();
+    const honap = String(maiDatum.getMonth() + 1).padStart(2, '0');
+    const nap = String(maiDatum.getDate()).padStart(2, '0');
+    const maxDatum = new Date();
+    maxDatum.setMonth(maxDatum.getMonth() + 1);
+    const maxEv = maxDatum.getFullYear();
+    const maxHonap = String(maxDatum.getMonth() + 1).padStart(2, '0');
+    const maxNap = String(maxDatum.getDate()).padStart(2, '0');
+    const maxDatumFormazott = `${maxEv}-${maxHonap}-${maxNap}`;
+    const maiDatumFormazott = `${ev}-${honap}-${nap}`;
+    datumInput.min = maiDatumFormazott;
+    datumInput.max = maxDatumFormazott;
+    
+
+    datumInput.min = maiDatumFormazott;
+    
+});
+</script>
+
 </html>
