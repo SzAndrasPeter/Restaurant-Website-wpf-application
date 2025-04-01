@@ -8,4 +8,16 @@
     <UseWPF>true</UseWPF>
   </PropertyGroup>
 
+  <ItemGroup>
+    <None Remove="cici_logo_small.png" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\Restaurant_Lib\Restaurant_Lib.csproj" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Resource Include="cici_logo_small.png" />
+  </ItemGroup>
+
 </Project>

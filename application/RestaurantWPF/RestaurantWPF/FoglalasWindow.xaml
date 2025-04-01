@@ -108,16 +108,20 @@
                 <ColumnDefinition Width="20"/>
             </Grid.ColumnDefinitions>
 
-            <Ellipse Grid.Row="1" Grid.Column="1" Width="80" Height="80" Stroke="Black" Fill="LightGray"/>
+            <Ellipse Grid.Row="1" Grid.Column="1" Width="80" Height="80" Stroke="Black">
+                <Ellipse.Fill>
+                    <ImageBrush ImageSource="/cici_logo_small.png"/>
+                </Ellipse.Fill>
+            </Ellipse>
             <Button Content="Kezdőlap" x:Name="btn_foglalasKezdolap" Grid.Row="1" Grid.Column="3" Click="btn_foglalasKezdolap_Click" Style="{StaticResource NavButtonStyle}"/>
         </Grid>
         
         <!--Body-->
         <Grid Background="LightSteelBlue">
             <Grid.RowDefinitions>
-                <RowDefinition Height="100"/>
-                <RowDefinition Height="340"/>
-                <RowDefinition Height="100"/>
+                <RowDefinition Height="50"/>
+                <RowDefinition Height="440"/>
+                <RowDefinition Height="50"/>
             </Grid.RowDefinitions>
             <Grid.ColumnDefinitions>
                 <ColumnDefinition Width="100"/>
@@ -138,6 +142,8 @@
                         <RowDefinition Height="*"/>
                         <RowDefinition Height="5"/>
                         <RowDefinition Height="*"/>
+                        <RowDefinition Height="5"/>
+                        <RowDefinition Height="*"/>
                         <RowDefinition Height="10"/>
                     </Grid.RowDefinitions>
                     <Grid.ColumnDefinitions>
@@ -145,7 +151,7 @@
                         <ColumnDefinition Width="*"/>
                         <ColumnDefinition Width="10"/>
                         <ColumnDefinition Width="*"/>
-                        <ColumnDefinition Width="50"/>
+                        <ColumnDefinition Width="75"/>
                         <ColumnDefinition Width="*"/>
                         <ColumnDefinition Width="10"/>
                         <ColumnDefinition Width="*"/>
@@ -154,13 +160,16 @@
 
                     <!--FOGLALÁS: pontos dátum(datepicker), hány fő, email cím-->
                     <Label Content="Email cím:" Grid.Row="1" Grid.Column="1" FontSize="18" HorizontalAlignment="Center" VerticalAlignment="Center"/>
-                    <TextBox Text="pelda@gmail.com" Grid.Row="1" Grid.Column="3" Height="40" Width="170" FontSize="18" HorizontalAlignment="Center" VerticalAlignment="Center"/>
+                    <TextBox x:Name="EmailCim" Text="pelda@gmail.com" Grid.Row="1" Grid.Column="3" Height="40" Width="170" FontSize="18" HorizontalAlignment="Center" VerticalAlignment="Center"/>
 
-                    <Label Content="Válasszon dátumot!" Grid.Row="3" Grid.Column="1" FontSize="18" HorizontalAlignment="Center" VerticalAlignment="Center"/>
-                    <DatePicker Name="ReservationDatePicker" Grid.Row="3" Grid.Column="3" HorizontalAlignment="Left" VerticalAlignment="Top"/>
+                    <Label Content="Telefonszám:" Grid.Row="3" Grid.Column="1" FontSize="18" HorizontalAlignment="Center" VerticalAlignment="Center"/>
+                    <TextBox x:Name="Telefonszam" Text="+36 1 234 5678" Grid.Row="3" Grid.Column="3" Height="40" Width="170" FontSize="18" HorizontalAlignment="Center" VerticalAlignment="Center"/>
 
-                    <Label Content="Válasszon időpontot!" Grid.Row="5" Grid.Column="1" FontSize="18" HorizontalAlignment="Center" VerticalAlignment="Center"/>
-                    <ComboBox Name="TimeComboBox" Grid.Row="5" Grid.Column="3" HorizontalAlignment="Left" VerticalAlignment="Top">
+                    <Label Content="Válasszon dátumot!" Grid.Row="5" Grid.Column="1" FontSize="18" HorizontalAlignment="Center" VerticalAlignment="Center"/>
+                    <DatePicker x:Name="ReservationDatePicker" Grid.Row="5" Grid.Column="3" HorizontalAlignment="Left" VerticalAlignment="Top"/>
+
+                    <Label Content="Válasszon időpontot!" Grid.Row="7" Grid.Column="1" FontSize="18" HorizontalAlignment="Center" VerticalAlignment="Center"/>
+                    <ComboBox x:Name="TimeComboBox" Grid.Row="7" Grid.Column="3" HorizontalAlignment="Left" VerticalAlignment="Top">
                         <ComboBoxItem Content="12:00"/>
                         <ComboBoxItem Content="13:00"/>
                         <ComboBoxItem Content="14:00"/>
@@ -172,9 +181,8 @@
                         <ComboBoxItem Content="20:00"/>
                     </ComboBox>
 
-
-                    <Label Content="Hány főre?" Grid.Row="7" Grid.Column="1" FontSize="18" HorizontalAlignment="Center" VerticalAlignment="Center"/>
-                    <ComboBox Name="PeopleComboBox" Grid.Row="7" Grid.Column="3" HorizontalAlignment="Left" VerticalAlignment="Top">
+                    <Label Content="Hány főre?" Grid.Row="9" Grid.Column="1" FontSize="18" HorizontalAlignment="Center" VerticalAlignment="Center"/>
+                    <ComboBox x:Name="PeopleComboBox" Grid.Row="9" Grid.Column="3" HorizontalAlignment="Left" VerticalAlignment="Top">
                         <ComboBoxItem Content="1"/>
                         <ComboBoxItem Content="2"/>
                         <ComboBoxItem Content="3"/>
@@ -185,11 +193,20 @@
                         <ComboBoxItem Content="8"/>
                     </ComboBox>
 
-                    <Border Grid.Row="9" Grid.Column="1" Grid.ColumnSpan="3">
+                    <Border Grid.Row="11" Grid.Column="1" Grid.ColumnSpan="3">
                         <Button x:Name="btn_foglalas" Content="Foglalás véglegesítése" Click="btn_foglalas_Click" Style="{StaticResource RoundedButtonStyle}"/>
                     </Border>
 
                     <!--LEMONDÁS: email címmel - foglalások fájlből töröl-->
+                    <Label Content="A foglalás törléséhez" Grid.Row="1" Grid.Column="5" Grid.ColumnSpan="3" FontSize="20" HorizontalAlignment="Center" VerticalAlignment="Center"/>
+                    <Label Content="adja meg az email címét" Grid.Row="3" Grid.Column="5" Grid.ColumnSpan="3" FontSize="20" HorizontalAlignment="Center" VerticalAlignment="Center"/>
+
+                    <Label Content="Törlendő email cím:" Grid.Row="7" Grid.Column="5" FontSize="18" HorizontalAlignment="Center" VerticalAlignment="Center"/>
+                    <TextBox x:Name="TorlesEmail" Text="pelda2@gmail.com" Grid.Row="7" Grid.Column="7" Height="40" Width="170" FontSize="18" HorizontalAlignment="Center" VerticalAlignment="Center"/>
+
+                    <Border Grid.Row="11" Grid.Column="5" Grid.ColumnSpan="3">
+                        <Button x:Name="btn_foglalas_torles" Content="Foglalás véglegesítése" Click="btn_foglalas_torles_Click" Style="{StaticResource RoundedButtonStyle}"/>
+                    </Border>
 
                 </Grid>
             </Border>
