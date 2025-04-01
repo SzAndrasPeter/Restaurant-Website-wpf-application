@@ -205,7 +205,7 @@
                     <TextBox x:Name="TorlesEmail" Text="pelda2@gmail.com" Grid.Row="7" Grid.Column="7" Height="40" Width="170" FontSize="18" HorizontalAlignment="Center" VerticalAlignment="Center"/>
 
                     <Border Grid.Row="11" Grid.Column="5" Grid.ColumnSpan="3">
-                        <Button x:Name="btn_foglalas_torles" Content="Foglalás véglegesítése" Click="btn_foglalas_torles_Click" Style="{StaticResource RoundedButtonStyle}"/>
+                        <Button x:Name="btn_foglalas_torles" Content="Foglalás törlése" Click="btn_foglalas_torles_Click" Style="{StaticResource RoundedButtonStyle}"/>
                     </Border>
 
                 </Grid>

@@ -21,7 +21,7 @@ namespace RestaurantWPF
         {
             InitializeComponent();
             ReservationDatePicker.DisplayDateStart = DateTime.Today;
-            ReservationDatePicker.DisplayDateEnd = DateTime.Today.AddDays(31);
+            ReservationDatePicker.DisplayDateEnd = DateTime.Today.AddDays(30);
         }
 
         private void btn_foglalasKezdolap_Click(object sender, RoutedEventArgs e)
