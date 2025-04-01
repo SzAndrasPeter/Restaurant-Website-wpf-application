@@ -1,0 +1,54 @@
+[
+  {
+    "Email": "kispista@gmail.com",
+    "Kenyerlangosok": {
+      "Sonk\u00E1s": 4,
+      "Juht\u00FAr\u00F3s": 1,
+      "Szalonn\u00E1s": 5
+    },
+    "Eloetelek": {
+      "Hortob\u00E1gyi palacsinta": 2,
+      "Vel\u0151s pir\u00EDt\u00F3s": 2,
+      "Hideg libam\u00E1j zs\u00EDrj\u00E1ban": 1
+    },
+    "Levesek": {
+      "Fokhagymakr\u00E9m leves": 3,
+      "Csirke h\u00FAsleves": 3,
+      "K\u00E1posztaleves": 3
+    },
+    "Foetelek": {
+      "Paprik\u00E1s csirke vajas nokedlivel": 1,
+      "M\u00E1trai Borzaska rizibizivel": 2,
+      "S\u00FClt szarvasmarhaszelet galusk\u00E1val": 3
+    },
+    "Desszertek": {
+      "Szilv\u00E1sgomb\u00F3c porcukorral (3 db)": 2
+    }
+  },
+  {
+    "Email": "pelda@gmail.com",
+    "Kenyerlangosok": {
+      "Sonk\u00E1s": 4,
+      "Juht\u00FAr\u00F3s": 1,
+      "Szalonn\u00E1s": 5
+    },
+    "Eloetelek": {
+      "Hortob\u00E1gyi palacsinta": 2,
+      "Vel\u0151s pir\u00EDt\u00F3s": 2,
+      "Hideg libam\u00E1j zs\u00EDrj\u00E1ban": 1
+    },
+    "Levesek": {
+      "Fokhagymakr\u00E9m leves": 3,
+      "Csirke h\u00FAsleves": 3,
+      "K\u00E1posztaleves": 3
+    },
+    "Foetelek": {
+      "Paprik\u00E1s csirke vajas nokedlivel": 1,
+      "M\u00E1trai Borzaska rizibizivel": 2,
+      "S\u00FClt szarvasmarhaszelet galusk\u00E1val": 3
+    },
+    "Desszertek": {
+      "Szilv\u00E1sgomb\u00F3c porcukorral (3 db)": 2
+    }
+  }
+]

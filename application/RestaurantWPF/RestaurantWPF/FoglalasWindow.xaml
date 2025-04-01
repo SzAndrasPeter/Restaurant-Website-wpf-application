@@ -117,7 +117,7 @@
         </Grid>
         
         <!--Body-->
-        <Grid Background="LightSteelBlue">
+        <Grid Background="Beige">
             <Grid.RowDefinitions>
                 <RowDefinition Height="50"/>
                 <RowDefinition Height="440"/>
@@ -129,7 +129,7 @@
                 <ColumnDefinition Width="100"/>
             </Grid.ColumnDefinitions>
 
-            <Border Grid.Row="1" Grid.Column="1" Background="DarkGray" BorderThickness="2" BorderBrush="Black">
+            <Border Grid.Row="1" Grid.Column="1" Background="DarkGray" BorderThickness="4" BorderBrush="DarkRed">
                 <Grid>
                     <Grid.RowDefinitions>
                         <RowDefinition Height="20"/>

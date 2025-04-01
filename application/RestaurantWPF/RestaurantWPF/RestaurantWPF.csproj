@@ -20,4 +20,10 @@
     <Resource Include="cici_logo_small.png" />
   </ItemGroup>
 
+  <ItemGroup>
+    <None Update="etelek.txt">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </None>
+  </ItemGroup>
+
 </Project>

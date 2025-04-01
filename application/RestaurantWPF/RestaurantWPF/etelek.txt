@@ -1,0 +1,18 @@
+Nev;Tipus;Ar
+Sonkás;Kenyérlángos;600
+Juhtúrós;Kenyérlángos;800
+Szalonnás;Kenyérlángos;750
+Hortobágyi palacsinta;Előétel;950
+Velős pirítós;Előétel;750
+Hideg libamáj zsírjában;Előétel;900
+Fokhagymakrém leves;Leves;1000
+Csirke húsleves;Leves;750
+Káposztaleves;Leves;800
+Paprikás csirke vajas nokedlivel;Főétel;3100
+Mátrai Borzaska rizibizivel;Főétel;2800
+Marhasült lecsóval és steak burgonyával;Főétel;3450
+Marhapörkölt tarhonyával;Főétel;2900
+Sült szarvasmarhaszelet galuskával;Főétel;4000
+Rákóczi-túrós;Desszert;1200
+Somlói galuska;Desszert;1100
+Szilvásgombóc porcukorral (3 db);Desszert;950

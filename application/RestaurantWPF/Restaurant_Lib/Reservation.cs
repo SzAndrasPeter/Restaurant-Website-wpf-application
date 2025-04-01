@@ -1,8 +1,8 @@
-﻿namespace Restaurant_Lib
-{
-    using System.IO;
-    using System.Text.Json;
+﻿using System.IO;
+using System.Text.Json;
 
+namespace Restaurant_Lib
+{
     public class Reservation
     {
         public string Date { get; set; }
@@ -40,9 +40,9 @@
                 PeopleCount = people
             };
 
-            bool isDuplicate = reservations.Any(r =>
-                r.Email == newReservation.Email ||
-                r.Phone == newReservation.Phone
+            bool isDuplicate = reservations.Any(x =>
+                x.Email == newReservation.Email ||
+                x.Phone == newReservation.Phone
             );
 
             if (isDuplicate)
@@ -72,7 +72,7 @@
             int originalCount = reservations.Count;
 
             // Remove all matching reservations
-            reservations.RemoveAll(r => r.Email.Equals(emailToDelete, StringComparison.OrdinalIgnoreCase));
+            reservations.RemoveAll(x => x.Email.Equals(emailToDelete, StringComparison.OrdinalIgnoreCase));
 
             if (originalCount == reservations.Count)
             {

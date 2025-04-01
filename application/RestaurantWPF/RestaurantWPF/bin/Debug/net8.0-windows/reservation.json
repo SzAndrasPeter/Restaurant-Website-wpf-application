@@ -1,1 +1,16 @@
-[]
+[
+  {
+    "Date": "2025. 04. 02.",
+    "Time": "14:00",
+    "Email": "pelda@gmail.com",
+    "Phone": "\u002B36 1 234 5678",
+    "PeopleCount": "4"
+  },
+  {
+    "Date": "2025. 04. 02.",
+    "Time": "14:00",
+    "Email": "kispista@gmail.com",
+    "Phone": "\u002B36 1 234 8765",
+    "PeopleCount": "5"
+  }
+]

@@ -1,6 +1,0 @@
-Kenyérlángos:sonkás,600;juhtúrós,800;szalonnás,750
-
-Előételek:Hortobágyi palacsinta,950;Velős pirítós,750;Hideg libamáj zsírjában,900
-Levesek:Fokhagymakrém leves,1000;Csirke húsleves,750;Káposztaleves,800
-Főételek:Paprikás csirke vajas nokedlivel,3100;Mátrai Borzaska rizibizivel,2800;Marhasült csípős lecsóval és steak burgonyával,3450;Marhapörkölt tarhonyával,2900
-Desszertek:Rákóczi-túrós,1200;Somlói galuska,1100;Szilvásgombóc porcukorral(3 db),950

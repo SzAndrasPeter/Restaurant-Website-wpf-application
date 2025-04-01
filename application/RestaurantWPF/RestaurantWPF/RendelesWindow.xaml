@@ -6,9 +6,264 @@
         xmlns:local="clr-namespace:RestaurantWPF"
         mc:Ignorable="d"
         Title="Mici kifőzdéje" Width="1080" Height="720" ResizeMode="NoResize" WindowStartupLocation="CenterScreen">
-    <Grid>
-        <TextBlock Text="Rendelés Oldal" FontSize="32" FontWeight="Bold" HorizontalAlignment="Center" VerticalAlignment="Center"/>
+    <Window.Resources>
+        <Style x:Key="NavButtonStyle" TargetType="Button">
+            <Setter Property="Background" Value="Transparent"/>
+            <Setter Property="BorderThickness" Value="0"/>
+            <Setter Property="FontSize" Value="20"/>
+            <Setter Property="Foreground" Value="gold"/>
+            <Setter Property="Margin" Value="10"/>
+            <Setter Property="Cursor" Value="Hand"/>
+            <Setter Property="FocusVisualStyle" Value="{x:Null}"/>
 
-        <Button Content="Vissza a főoldalra" Width="200" Height="50" FontSize="18" VerticalAlignment="Bottom" HorizontalAlignment="Center" Margin="0,0,0,50" Click="BackToMain_Click"/>
-    </Grid>
+            <Setter Property="Template">
+                <Setter.Value>
+                    <ControlTemplate TargetType="Button">
+                        <ContentPresenter HorizontalAlignment="Center" VerticalAlignment="Center"/>
+                    </ControlTemplate>
+                </Setter.Value>
+            </Setter>
+            <Style.Triggers>
+                <Trigger Property="IsMouseOver" Value="True">
+                    <Setter Property="Foreground" Value="White"/>
+                </Trigger>
+            </Style.Triggers>
+        </Style>
+
+        <Style TargetType="DatePicker">
+            <Setter Property="FontSize" Value="16"/>
+            <Setter Property="Width" Value="150"/>
+            <Setter Property="Height" Value="35"/>
+            <Setter Property="Margin" Value="10"/>
+            <Setter Property="Background" Value="white"/>
+            <Setter Property="BorderBrush" Value="DarkRed"/>
+            <Setter Property="BorderThickness" Value="2"/>
+        </Style>
+
+        <Style TargetType="ComboBox">
+            <Setter Property="FontSize" Value="16"/>
+            <Setter Property="Width" Value="120"/>
+            <Setter Property="Height" Value="35"/>
+            <Setter Property="Margin" Value="10"/>
+            <Setter Property="Background" Value="White"/>
+            <Setter Property="BorderBrush" Value="DarkRed"/>
+            <Setter Property="BorderThickness" Value="2"/>
+        </Style>
+
+        <Style x:Key="RoundedButtonStyle" TargetType="Button">
+            <Setter Property="Width" Value="280"/>
+            <Setter Property="Height" Value="50"/>
+            <Setter Property="FontSize" Value="22"/>
+            <Setter Property="BorderThickness" Value="2"/>
+            <Setter Property="Padding" Value="5"/>
+            <Setter Property="Background" Value="DarkRed"/>
+            <Setter Property="Foreground" Value="Gold"/>
+            <Setter Property="BorderBrush" Value="Black"/>
+            <Setter Property="Cursor" Value="Hand"/>
+            <Setter Property="Template">
+                <Setter.Value>
+                    <ControlTemplate TargetType="Button">
+                        <Border Background="{TemplateBinding Background}"
+                BorderBrush="{TemplateBinding BorderBrush}"
+                BorderThickness="{TemplateBinding BorderThickness}"
+                CornerRadius="20" Padding="5">
+                            <ContentPresenter HorizontalAlignment="Center" VerticalAlignment="Center"/>
+                        </Border>
+                    </ControlTemplate>
+                </Setter.Value>
+            </Setter>
+
+            <Style.Triggers>
+                <Trigger Property="IsMouseOver" Value="True">
+                    <Setter Property="Background" Value="DarkRed"/>
+                    <Setter Property="Foreground" Value="White"/>
+                    <Setter Property="Effect">
+                        <Setter.Value>
+                            <DropShadowEffect ShadowDepth="5"/>
+                        </Setter.Value>
+                    </Setter>
+                </Trigger>
+            </Style.Triggers>
+        </Style>
+    </Window.Resources>
+
+    <StackPanel>
+        <Grid Background="DarkRed">
+            <Grid.RowDefinitions>
+                <RowDefinition Height="5"/>
+                <RowDefinition Height="80"/>
+                <RowDefinition Height="5"/>
+            </Grid.RowDefinitions>
+            <Grid.ColumnDefinitions>
+                <ColumnDefinition Width="5"/>
+                <ColumnDefinition Width="*"/>
+                <ColumnDefinition Width="20"/>
+                <ColumnDefinition Width="*"/>
+                <ColumnDefinition Width="20"/>
+                <ColumnDefinition Width="*"/>
+                <ColumnDefinition Width="20"/>
+                <ColumnDefinition Width="*"/>
+                <ColumnDefinition Width="20"/>
+                <ColumnDefinition Width="520"/>
+                <ColumnDefinition Width="20"/>
+            </Grid.ColumnDefinitions>
+
+            <Ellipse Grid.Row="1" Grid.Column="1" Width="80" Height="80" Stroke="Black">
+                <Ellipse.Fill>
+                    <ImageBrush ImageSource="/cici_logo_small.png"/>
+                </Ellipse.Fill>
+            </Ellipse>
+            <Button Content="Kezdőlap" x:Name="btn_rendelesKezdolap" Grid.Row="1" Grid.Column="3" Click="btn_rendelesKezdolap_Click" Style="{StaticResource NavButtonStyle}"/>
+        </Grid>
+
+        <!--Body-->
+        <Grid Background="beige">
+            <Grid.RowDefinitions>
+                <RowDefinition Height="50"/>
+                <RowDefinition Height="440"/>
+                <RowDefinition Height="50"/>
+            </Grid.RowDefinitions>
+            <Grid.ColumnDefinitions>
+                <ColumnDefinition Width="80"/>
+                <ColumnDefinition Width="*"/>
+                <ColumnDefinition Width="80"/>
+            </Grid.ColumnDefinitions>
+            <Border Grid.Row="1" Grid.Column="1" Background="DarkGray" BorderThickness="4" BorderBrush="DarkRed">
+                <Grid>
+                    <Grid.RowDefinitions>
+                        <RowDefinition Height="5"/>
+                        <RowDefinition Height="*"/>
+                        <RowDefinition Height="5"/>
+                        <RowDefinition Height="*"/>
+                        <RowDefinition Height="5"/>
+                        <RowDefinition Height="*"/>
+                        <RowDefinition Height="5"/>
+                        <RowDefinition Height="*"/>
+                        <RowDefinition Height="5"/>
+                        <RowDefinition Height="*"/>
+                        <RowDefinition Height="5"/>
+                        <RowDefinition Height="*"/>
+                        <RowDefinition Height="5"/>
+                        <RowDefinition Height="*"/>
+                        <RowDefinition Height="5"/>
+                        <RowDefinition Height="*"/>
+                        <RowDefinition Height="5"/>
+                        <RowDefinition Height="*"/>
+                        <RowDefinition Height="5"/>
+                        <RowDefinition Height="*"/>
+                        <RowDefinition Height="5"/>
+                        <RowDefinition Height="*"/>
+                        <RowDefinition Height="5"/>
+                        <RowDefinition Height="*"/>
+                        <RowDefinition Height="5"/>
+                    </Grid.RowDefinitions>
+                    <Grid.ColumnDefinitions>
+                        <ColumnDefinition Width="20"/>
+                        <ColumnDefinition Width="180"/>
+                        <ColumnDefinition Width="5"/>
+                        <ColumnDefinition Width="*"/>
+                        <ColumnDefinition Width="5"/>
+                        <ColumnDefinition Width="*"/>
+                        <ColumnDefinition Width="30"/>
+                        <ColumnDefinition Width="300"/>
+                        <ColumnDefinition Width="5"/>
+                        <ColumnDefinition Width="*"/>
+                        <ColumnDefinition Width="5"/>
+                        <ColumnDefinition Width="*"/>
+                        <ColumnDefinition Width="20"/>
+                    </Grid.ColumnDefinitions>
+
+                    
+                    <Label Content="Kenyérlángosok" Grid.Row="1" Grid.Column="1" Grid.ColumnSpan="5" FontSize="18" HorizontalAlignment="Center" VerticalAlignment="Center"/>
+                    <Label x:Name="kenyerlangos1" Grid.Row="3" Grid.Column="1" FontSize="16" HorizontalAlignment="Center" VerticalAlignment="Center"/>
+                    <Slider x:Name="slider_kenyerlangos1" Grid.Row="3" Grid.Column="3" Maximum="8" TickPlacement="BottomRight" TickFrequency="1" IsSnapToTickEnabled="True"/>
+                    <Label x:Name="cb_kenyerlangos1" Content="600 Ft" Grid.Row="3" Grid.Column="5" FontSize="16" HorizontalAlignment="Center" VerticalAlignment="Center"/>
+                    <Label x:Name="kenyerlangos2" Grid.Row="5" Grid.Column="1" FontSize="16" HorizontalAlignment="Center" VerticalAlignment="Center"/>
+                    <Slider x:Name="slider_kenyerlangos2" Grid.Row="5" Grid.Column="3" Maximum="8" TickPlacement="BottomRight" TickFrequency="1" IsSnapToTickEnabled="True"/>
+                    <Label x:Name="cb_kenyerlangos2" Content="800 Ft" Grid.Row="5" Grid.Column="5" FontSize="16" HorizontalAlignment="Center" VerticalAlignment="Center"/>
+                    <Label x:Name="kenyerlangos3" Grid.Row="7" Grid.Column="1" FontSize="16" HorizontalAlignment="Center" VerticalAlignment="Center"/>
+                    <Slider x:Name="slider_kenyerlangos3" Grid.Row="7" Grid.Column="3" Maximum="8" TickPlacement="BottomRight" TickFrequency="1" IsSnapToTickEnabled="True"/>
+                    <Label x:Name="cb_kenyerlangos3" Content="750 Ft" Grid.Row="7" Grid.Column="5" FontSize="16" HorizontalAlignment="Center" VerticalAlignment="Center"/>
+
+                    
+                    <Label Content="Előételek" Grid.Row="9" Grid.Column="1" Grid.ColumnSpan="5" FontSize="18" HorizontalAlignment="Center" VerticalAlignment="Center"/>
+                    <Label x:Name="eloetel1" Grid.Row="11" Grid.Column="1" FontSize="16" HorizontalAlignment="Center" VerticalAlignment="Center"/>
+                    <Slider x:Name="slider_eloetel1" Grid.Row="11" Grid.Column="3" Maximum="8" TickPlacement="BottomRight" TickFrequency="1" IsSnapToTickEnabled="True"/>
+                    <Label x:Name="cb_eloetel1" Content="950 Ft" Grid.Row="11" Grid.Column="5" FontSize="16" HorizontalAlignment="Center" VerticalAlignment="Center"/>
+                    <Label x:Name="eloetel2" Grid.Row="13" Grid.Column="1" FontSize="16" HorizontalAlignment="Center" VerticalAlignment="Center"/>
+                    <Slider x:Name="slider_eloetel2" Grid.Row="13" Grid.Column="3" Maximum="8" TickPlacement="BottomRight" TickFrequency="1" IsSnapToTickEnabled="True"/>
+                    <Label x:Name="cb_eloetel2" Content="750 Ft" Grid.Row="13" Grid.Column="5" FontSize="16" HorizontalAlignment="Center" VerticalAlignment="Center"/>
+                    <Label x:Name="eloetel3" Grid.Row="15" Grid.Column="1" FontSize="16" HorizontalAlignment="Center" VerticalAlignment="Center"/>
+                    <Slider x:Name="slider_eloetel3" Grid.Row="15" Grid.Column="3" Maximum="8" TickPlacement="BottomRight" TickFrequency="1" IsSnapToTickEnabled="True"/>
+                    <Label x:Name="cb_eloetel3" Content="900 Ft" Grid.Row="15" Grid.Column="5" FontSize="16" HorizontalAlignment="Center" VerticalAlignment="Center"/>
+
+                    
+                    <Label Content="Levesek" Grid.Row="17" Grid.Column="1" Grid.ColumnSpan="5" FontSize="18" HorizontalAlignment="Center" VerticalAlignment="Center"/>
+                    <Label x:Name="leves1" Grid.Row="19" Grid.Column="1" FontSize="16" HorizontalAlignment="Center" VerticalAlignment="Center"/>
+                    <Slider x:Name="slider_leves1" Grid.Row="19" Grid.Column="3" Maximum="8" TickPlacement="BottomRight" TickFrequency="1" IsSnapToTickEnabled="True"/>
+                    <Label x:Name="cb_leves1" Content="1000 Ft" Grid.Row="19" Grid.Column="5" FontSize="16" HorizontalAlignment="Center" VerticalAlignment="Center"/>
+                    <Label x:Name="leves2" Grid.Row="21" Grid.Column="1" FontSize="16" HorizontalAlignment="Center" VerticalAlignment="Center"/>
+                    <Slider x:Name="slider_leves2" Grid.Row="21" Grid.Column="3" Maximum="8" TickPlacement="BottomRight" TickFrequency="1" IsSnapToTickEnabled="True"/>
+                    <Label x:Name="cb_leves2" Content="750 Ft" Grid.Row="21" Grid.Column="5" FontSize="16" HorizontalAlignment="Center" VerticalAlignment="Center"/>
+                    <Label x:Name="leves3" Grid.Row="23" Grid.Column="1" FontSize="16" HorizontalAlignment="Center" VerticalAlignment="Center"/>
+                    <Slider x:Name="slider_leves3" Grid.Row="23" Grid.Column="3" Maximum="8" TickPlacement="BottomRight" TickFrequency="1" IsSnapToTickEnabled="True"/>
+                    <Label x:Name="cb_leves3" Content="800 Ft" Grid.Row="23" Grid.Column="5" FontSize="16" HorizontalAlignment="Center" VerticalAlignment="Center"/>
+
+                    
+                    <Label Content="Főételek" Grid.Row="1" Grid.Column="7" Grid.ColumnSpan="3" FontSize="18" HorizontalAlignment="Center" VerticalAlignment="Center"/>
+                    <Label x:Name="foetel1" Grid.Row="3" Grid.Column="7" FontSize="16" HorizontalAlignment="Center" VerticalAlignment="Center"/>
+                    <Slider x:Name="slider_foetel1" Grid.Row="3" Grid.Column="9" Maximum="8" TickPlacement="BottomRight" TickFrequency="1" IsSnapToTickEnabled="True"/>
+                    <Label x:Name="cb_foetel1" Content="3100 Ft" Grid.Row="3" Grid.Column="11" FontSize="16" HorizontalAlignment="Center" VerticalAlignment="Center"/>
+                    <Label x:Name="foetel2" Grid.Row="5" Grid.Column="7" FontSize="16" HorizontalAlignment="Center" VerticalAlignment="Center"/>
+                    <Slider x:Name="slider_foetel2" Grid.Row="5" Grid.Column="9" Maximum="8" TickPlacement="BottomRight" TickFrequency="1" IsSnapToTickEnabled="True"/>
+                    <Label x:Name="cb_foetel2" Content="2800 Ft" Grid.Row="5" Grid.Column="11" FontSize="16" HorizontalAlignment="Center" VerticalAlignment="Center"/>
+                    <Label x:Name="foetel3" Grid.Row="7" Grid.Column="7" FontSize="16" HorizontalAlignment="Center" VerticalAlignment="Center"/>
+                    <Slider x:Name="slider_foetel3" Grid.Row="7" Grid.Column="9" Maximum="8" TickPlacement="BottomRight" TickFrequency="1" IsSnapToTickEnabled="True"/>
+                    <Label x:Name="cb_foetel3" Content="3450 Ft" Grid.Row="7" Grid.Column="11" FontSize="16" HorizontalAlignment="Center" VerticalAlignment="Center"/>
+                    <Label x:Name="foetel4" Grid.Row="9" Grid.Column="7" FontSize="16" HorizontalAlignment="Center" VerticalAlignment="Center"/>
+                    <Slider x:Name="slider_foetel4" Grid.Row="9" Grid.Column="9" Maximum="8" TickPlacement="BottomRight" TickFrequency="1" IsSnapToTickEnabled="True"/>
+                    <Label x:Name="cb_foetel4" Content="2900 Ft" Grid.Row="9" Grid.Column="11" FontSize="16" HorizontalAlignment="Center" VerticalAlignment="Center"/>
+                    <Label x:Name="foetel5" Grid.Row="11" Grid.Column="7" FontSize="16" HorizontalAlignment="Center" VerticalAlignment="Center"/>
+                    <Slider x:Name="slider_foetel5" Grid.Row="11" Grid.Column="9" Maximum="8" TickPlacement="BottomRight" TickFrequency="1" IsSnapToTickEnabled="True"/>
+                    <Label x:Name="cb_foetel5" Content="4000 Ft" Grid.Row="11" Grid.Column="11" FontSize="16" HorizontalAlignment="Center" VerticalAlignment="Center"/>
+
+
+                    <Label Content="Desszertek" Grid.Row="13" Grid.Column="7" Grid.ColumnSpan="5" FontSize="18" HorizontalAlignment="Center" VerticalAlignment="Center"/>
+                    <Label x:Name="desszert1" Grid.Row="15" Grid.Column="7" FontSize="16" HorizontalAlignment="Center" VerticalAlignment="Center"/>
+                    <Slider x:Name="slider_desszert1" Grid.Row="15" Grid.Column="9" Maximum="8" TickPlacement="BottomRight" TickFrequency="1" IsSnapToTickEnabled="True"/>
+                    <Label x:Name="cb_desszert1" Content="1200 Ft" Grid.Row="15" Grid.Column="11" FontSize="16" HorizontalAlignment="Center" VerticalAlignment="Center"/>
+                    <Label x:Name="desszert2" Grid.Row="17" Grid.Column="7" FontSize="16" HorizontalAlignment="Center" VerticalAlignment="Center"/>
+                    <Slider x:Name="slider_desszert2" Grid.Row="17" Grid.Column="9" Maximum="8" TickPlacement="BottomRight" TickFrequency="1" IsSnapToTickEnabled="True"/>
+                    <Label x:Name="cb_desszert2" Content="1100 Ft" Grid.Row="17" Grid.Column="11" FontSize="16" HorizontalAlignment="Center" VerticalAlignment="Center"/>
+                    <Label x:Name="desszert3" Grid.Row="19" Grid.Column="7" FontSize="16" HorizontalAlignment="Center" VerticalAlignment="Center"/>
+                    <Slider x:Name="slider_desszert3" Grid.Row="19" Grid.Column="9" Maximum="8" TickPlacement="BottomRight" TickFrequency="1" IsSnapToTickEnabled="True"/>
+                    <Label x:Name="cb_desszert3" Content="950 Ft" Grid.Row="19" Grid.Column="11" FontSize="16" HorizontalAlignment="Center" VerticalAlignment="Center"/>
+
+                    
+                    <Border Grid.Row="21" Grid.Column="7" Grid.ColumnSpan="5" Grid.RowSpan="3">
+                        <Button x:Name="btn_rendeles" Content="Rendelés véglegesítése" Click="btn_rendeles_Click" Style="{StaticResource RoundedButtonStyle}"/>
+                    </Border>
+
+                </Grid>
+            </Border>
+
+        </Grid>
+        <Grid Background="DarkRed">
+            <Grid.RowDefinitions>
+                <RowDefinition Height="5"/>
+                <RowDefinition Height="50"/>
+                <RowDefinition Height="35"/>
+            </Grid.RowDefinitions>
+            <Grid.ColumnDefinitions>
+                <ColumnDefinition Width="20"/>
+                <ColumnDefinition Width="*"/>
+                <ColumnDefinition Width="20"/>
+                <ColumnDefinition Width="*"/>
+                <ColumnDefinition Width="20"/>
+            </Grid.ColumnDefinitions>
+
+            <TextBlock Text="© 2025 Mici kifőzdéje - All rights reserved" Grid.Row="1" Grid.Column="1" FontSize="14" Foreground="Gold" HorizontalAlignment="Center" VerticalAlignment="Center"/>
+            <TextBlock Text="Elérhetőségeink a weboldalon találhatóak!" Grid.Row="1" Grid.Column="3" FontSize="14" Foreground="Gold" HorizontalAlignment="Center" VerticalAlignment="Center"/>
+        </Grid>
+    </StackPanel>
 </Window>
