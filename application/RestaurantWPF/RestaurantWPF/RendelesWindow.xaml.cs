@@ -42,6 +42,11 @@ namespace RestaurantWPF
             this.Close();
         }
 
+        private void btn_rendelesHelp_Click(object sender, RoutedEventArgs e)
+        {
+            MessageBox.Show("A csúszkával módosíthatja (0 - 8)\na rendelni kívánt ételek mennyiségét.","Használati útmutató", MessageBoxButton.OK, MessageBoxImage.Information);
+        }
+
         private void Feltoltes()
         {
             foreach (var item in File.ReadAllLines("etelek.txt").Skip(1))
@@ -165,6 +170,14 @@ namespace RestaurantWPF
 
                             Order.SaveOrder(order);
                             MessageBox.Show($"A rendelés megtörtént a következő email címmel: {email}\nRendelését pincéreink hamarosan felszolgálják", "Rendelés megtörtént", MessageBoxButton.OK, MessageBoxImage.Information);
+
+                            MainWindow mainWindow = Application.Current.MainWindow as MainWindow;
+                            if (mainWindow != null)
+                            {
+                                mainWindow.Show();
+                            }
+
+                            this.Close();
                         }
                         else
                         {

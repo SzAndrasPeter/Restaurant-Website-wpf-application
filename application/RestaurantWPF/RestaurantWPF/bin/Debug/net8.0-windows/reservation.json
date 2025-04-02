@@ -3,35 +3,35 @@
     "Date": "2025. 04. 02.",
     "Time": "14:00",
     "Email": "pelda@gmail.com",
-    "Phone": "+36 1 234 5678",
+    "Phone": "\u002B36 1 234 5678",
     "PeopleCount": "4"
   },
   {
     "Date": "2025. 04. 04.",
     "Time": "17:00",
     "Email": "pelda2@gmail.com",
-    "Phone": "+36 1 234 5666",
+    "Phone": "\u002B36 1 234 5666",
     "PeopleCount": "3"
   },
   {
     "Date": "2025. 05. 01.",
     "Time": "13:00",
     "Email": "pedro@pascal.com",
-    "Phone": "+36 1 234 5699",
+    "Phone": "\u002B36 1 234 5699",
     "PeopleCount": "5"
   },
   {
     "Date": "2025. 04. 30.",
     "Time": "12:00",
     "Email": "asd@gmail.com",
-    "Phone": "+36 1 234 5555",
+    "Phone": "\u002B36 1 234 5555",
     "PeopleCount": "8"
   },
   {
     "Date": "2025-04-11",
     "Time": "16:45",
     "Email": "kukac@mukac.teszt",
-    "Phone": "+36365871581",
+    "Phone": "\u002B36365871581",
     "PeopleCount": "6"
   },
   {
@@ -40,5 +40,12 @@
     "Email": "asd@asd",
     "Phone": "1231231243",
     "PeopleCount": "2"
+  },
+  {
+    "Date": "2025. 04. 08.",
+    "Time": "16:00",
+    "Email": "pelda4@gmail.com",
+    "Phone": "\u002B36 1 234 5670",
+    "PeopleCount": "3"
   }
 ]

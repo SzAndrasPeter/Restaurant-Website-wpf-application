@@ -21,9 +21,7 @@ D:\GitHub\mici-restaurant\application\RestaurantWPF\RestaurantWPF\obj\Debug\net8
 D:\GitHub\mici-restaurant\application\RestaurantWPF\RestaurantWPF\obj\Debug\net8.0-windows\FoglalasWindow.g.cs
 D:\GitHub\mici-restaurant\application\RestaurantWPF\RestaurantWPF\obj\Debug\net8.0-windows\FoglalasWindow.baml
 D:\GitHub\mici-restaurant\application\RestaurantWPF\RestaurantWPF\obj\Debug\net8.0-windows\RendelesWindow.g.cs
-D:\GitHub\mici-restaurant\application\RestaurantWPF\RestaurantWPF\obj\Debug\net8.0-windows\SzamlaWindow.g.cs
 D:\GitHub\mici-restaurant\application\RestaurantWPF\RestaurantWPF\obj\Debug\net8.0-windows\RendelesWindow.baml
-D:\GitHub\mici-restaurant\application\RestaurantWPF\RestaurantWPF\obj\Debug\net8.0-windows\SzamlaWindow.baml
 D:\Documents and Settings\Dokumentumok\GitHub\mici-restaurant\application\RestaurantWPF\RestaurantWPF\bin\Debug\net8.0-windows\RestaurantWPF.exe
 D:\Documents and Settings\Dokumentumok\GitHub\mici-restaurant\application\RestaurantWPF\RestaurantWPF\bin\Debug\net8.0-windows\RestaurantWPF.deps.json
 D:\Documents and Settings\Dokumentumok\GitHub\mici-restaurant\application\RestaurantWPF\RestaurantWPF\bin\Debug\net8.0-windows\RestaurantWPF.runtimeconfig.json

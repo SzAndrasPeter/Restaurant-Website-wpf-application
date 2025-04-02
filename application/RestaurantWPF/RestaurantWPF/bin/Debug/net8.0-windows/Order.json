@@ -52,5 +52,41 @@
       "Soml\u00F3i galuska": 8,
       "Szilv\u00E1sgomb\u00F3c porcukorral (3 db)": 8
     }
+  },
+  {
+    "Email": "pelda4@gmail.com",
+    "Kenyerlangosok": {
+      "Juht\u00FAr\u00F3s": 1,
+      "Szalonn\u00E1s": 1
+    },
+    "Eloetelek": {
+      "Hortob\u00E1gyi palacsinta": 3,
+      "Hideg libam\u00E1j zs\u00EDrj\u00E1ban": 1
+    },
+    "Levesek": {},
+    "Foetelek": {},
+    "Desszertek": {
+      "Szilv\u00E1sgomb\u00F3c porcukorral (3 db)": 1
+    }
+  },
+  {
+    "Email": "pelda4@gmail.com",
+    "Kenyerlangosok": {},
+    "Eloetelek": {
+      "Hortob\u00E1gyi palacsinta": 1,
+      "Vel\u0151s pir\u00EDt\u00F3s": 1,
+      "Hideg libam\u00E1j zs\u00EDrj\u00E1ban": 1
+    },
+    "Levesek": {},
+    "Foetelek": {},
+    "Desszertek": {}
+  },
+  {
+    "Email": "pelda4@gmail.com",
+    "Kenyerlangosok": {},
+    "Eloetelek": {},
+    "Levesek": {},
+    "Foetelek": {},
+    "Desszertek": {}
   }
 ]

@@ -96,7 +96,7 @@
             </Grid.RowDefinitions>
             <Grid.ColumnDefinitions>
                 <ColumnDefinition Width="5"/>
-                <ColumnDefinition Width="*"/>
+                <ColumnDefinition Width="120"/>
                 <ColumnDefinition Width="20"/>
                 <ColumnDefinition Width="*"/>
                 <ColumnDefinition Width="20"/>
@@ -104,7 +104,9 @@
                 <ColumnDefinition Width="20"/>
                 <ColumnDefinition Width="*"/>
                 <ColumnDefinition Width="20"/>
-                <ColumnDefinition Width="520"/>
+                <ColumnDefinition Width="*"/>
+                <ColumnDefinition Width="20"/>
+                <ColumnDefinition Width="*"/>
                 <ColumnDefinition Width="20"/>
             </Grid.ColumnDefinitions>
 
@@ -114,6 +116,7 @@
                 </Ellipse.Fill>
             </Ellipse>
             <Button Content="Kezdőlap" x:Name="btn_rendelesKezdolap" Grid.Row="1" Grid.Column="3" Click="btn_rendelesKezdolap_Click" Style="{StaticResource NavButtonStyle}"/>
+            <Button Content="Help" x:Name="btn_rendelesHelp" Grid.Row="1" Grid.Column="11" Click="btn_rendelesHelp_Click" Style="{StaticResource NavButtonStyle}"/>
         </Grid>
 
         <!--Body-->

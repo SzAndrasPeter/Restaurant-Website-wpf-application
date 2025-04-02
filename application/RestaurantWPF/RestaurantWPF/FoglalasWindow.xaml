@@ -96,7 +96,7 @@
             </Grid.RowDefinitions>
             <Grid.ColumnDefinitions>
                 <ColumnDefinition Width="5"/>
-                <ColumnDefinition Width="*"/>
+                <ColumnDefinition Width="120"/>
                 <ColumnDefinition Width="20"/>
                 <ColumnDefinition Width="*"/>
                 <ColumnDefinition Width="20"/>
@@ -104,7 +104,9 @@
                 <ColumnDefinition Width="20"/>
                 <ColumnDefinition Width="*"/>
                 <ColumnDefinition Width="20"/>
-                <ColumnDefinition Width="520"/>
+                <ColumnDefinition Width="*"/>
+                <ColumnDefinition Width="20"/>
+                <ColumnDefinition Width="*"/>
                 <ColumnDefinition Width="20"/>
             </Grid.ColumnDefinitions>
 
@@ -202,7 +204,7 @@
                     <Label Content="adja meg az email címét" Grid.Row="3" Grid.Column="5" Grid.ColumnSpan="3" FontSize="20" HorizontalAlignment="Center" VerticalAlignment="Center"/>
 
                     <Label Content="Törlendő email cím:" Grid.Row="7" Grid.Column="5" FontSize="18" HorizontalAlignment="Center" VerticalAlignment="Center"/>
-                    <TextBox x:Name="TorlesEmail" Text="pelda2@gmail.com" Grid.Row="7" Grid.Column="7" Height="40" Width="170" FontSize="18" HorizontalAlignment="Center" VerticalAlignment="Center"/>
+                    <TextBox x:Name="TorlesEmail" Grid.Row="7" Grid.Column="7" Height="40" Width="170" FontSize="18" HorizontalAlignment="Center" VerticalAlignment="Center"/>
 
                     <Border Grid.Row="11" Grid.Column="5" Grid.ColumnSpan="3">
                         <Button x:Name="btn_foglalas_torles" Content="Foglalás törlése" Click="btn_foglalas_torles_Click" Style="{StaticResource RoundedButtonStyle}"/>
