@@ -7,10 +7,24 @@
     "PeopleCount": "4"
   },
   {
-    "Date": "2025. 04. 02.",
-    "Time": "14:00",
-    "Email": "kispista@gmail.com",
-    "Phone": "\u002B36 1 234 8765",
+    "Date": "2025. 04. 04.",
+    "Time": "17:00",
+    "Email": "pelda2@gmail.com",
+    "Phone": "\u002B36 1 234 5666",
+    "PeopleCount": "3"
+  },
+  {
+    "Date": "2025. 05. 01.",
+    "Time": "13:00",
+    "Email": "pedro@pascal.com",
+    "Phone": "\u002B36 1 234 5699",
     "PeopleCount": "5"
+  },
+  {
+    "Date": "2025. 04. 30.",
+    "Time": "12:00",
+    "Email": "asd@gmail.com",
+    "Phone": "\u002B36 1 234 5555",
+    "PeopleCount": "8"
   }
 ]

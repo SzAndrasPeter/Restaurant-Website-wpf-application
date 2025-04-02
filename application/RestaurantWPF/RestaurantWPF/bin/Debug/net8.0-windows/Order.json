@@ -1,54 +1,56 @@
-[
-  {
-    "Email": "kispista@gmail.com",
-    "Kenyerlangosok": {
-      "Sonk\u00E1s": 4,
-      "Juht\u00FAr\u00F3s": 1,
-      "Szalonn\u00E1s": 5
-    },
-    "Eloetelek": {
-      "Hortob\u00E1gyi palacsinta": 2,
-      "Vel\u0151s pir\u00EDt\u00F3s": 2,
-      "Hideg libam\u00E1j zs\u00EDrj\u00E1ban": 1
-    },
-    "Levesek": {
-      "Fokhagymakr\u00E9m leves": 3,
-      "Csirke h\u00FAsleves": 3,
-      "K\u00E1posztaleves": 3
-    },
-    "Foetelek": {
-      "Paprik\u00E1s csirke vajas nokedlivel": 1,
-      "M\u00E1trai Borzaska rizibizivel": 2,
-      "S\u00FClt szarvasmarhaszelet galusk\u00E1val": 3
-    },
-    "Desszertek": {
-      "Szilv\u00E1sgomb\u00F3c porcukorral (3 db)": 2
-    }
-  },
+﻿[
   {
     "Email": "pelda@gmail.com",
     "Kenyerlangosok": {
       "Sonk\u00E1s": 4,
-      "Juht\u00FAr\u00F3s": 1,
-      "Szalonn\u00E1s": 5
+      "Juht\u00FAr\u00F3s": 2,
+      "Szalonn\u00E1s": 1
     },
     "Eloetelek": {
-      "Hortob\u00E1gyi palacsinta": 2,
-      "Vel\u0151s pir\u00EDt\u00F3s": 2,
-      "Hideg libam\u00E1j zs\u00EDrj\u00E1ban": 1
+      "Hortob\u00E1gyi palacsinta": 5,
+      "Hideg libam\u00E1j zs\u00EDrj\u00E1ban": 2
     },
     "Levesek": {
-      "Fokhagymakr\u00E9m leves": 3,
-      "Csirke h\u00FAsleves": 3,
-      "K\u00E1posztaleves": 3
+      "Csirke h\u00FAsleves": 5
     },
     "Foetelek": {
-      "Paprik\u00E1s csirke vajas nokedlivel": 1,
-      "M\u00E1trai Borzaska rizibizivel": 2,
-      "S\u00FClt szarvasmarhaszelet galusk\u00E1val": 3
+      "M\u00E1trai Borzaska rizibizivel": 1,
+      "Marhas\u00FClt lecs\u00F3val \u00E9s steak burgony\u00E1val": 1,
+      "S\u00FClt szarvasmarhaszelet galusk\u00E1val": 2
     },
     "Desszertek": {
-      "Szilv\u00E1sgomb\u00F3c porcukorral (3 db)": 2
+      "Soml\u00F3i galuska": 1,
+      "Szilv\u00E1sgomb\u00F3c porcukorral (3 db)": 8
+    }
+  },
+  {
+    "Email": "asd@gmail.com",
+    "Kenyerlangosok": {
+      "Sonk\u00E1s": 8,
+      "Juht\u00FAr\u00F3s": 8,
+      "Szalonn\u00E1s": 8
+    },
+    "Eloetelek": {
+      "Hortob\u00E1gyi palacsinta": 8,
+      "Vel\u0151s pir\u00EDt\u00F3s": 8,
+      "Hideg libam\u00E1j zs\u00EDrj\u00E1ban": 8
+    },
+    "Levesek": {
+      "Fokhagymakr\u00E9m leves": 8,
+      "Csirke h\u00FAsleves": 8,
+      "K\u00E1posztaleves": 8
+    },
+    "Foetelek": {
+      "Paprik\u00E1s csirke vajas nokedlivel": 8,
+      "M\u00E1trai Borzaska rizibizivel": 8,
+      "Marhas\u00FClt lecs\u00F3val \u00E9s steak burgony\u00E1val": 8,
+      "Marhap\u00F6rk\u00F6lt tarhony\u00E1val": 8,
+      "S\u00FClt szarvasmarhaszelet galusk\u00E1val": 8
+    },
+    "Desszertek": {
+      "R\u00E1k\u00F3czi-t\u00FAr\u00F3s": 8,
+      "Soml\u00F3i galuska": 8,
+      "Szilv\u00E1sgomb\u00F3c porcukorral (3 db)": 8
     }
   }
 ]

@@ -50,7 +50,10 @@ namespace Restaurant_Lib
 
             string newJson = JsonSerializer.Serialize(orders, new JsonSerializerOptions { WriteIndented = true });
 
-            File.WriteAllText("Order.json", newJson);
+            using (StreamWriter writer = new StreamWriter("Order.json", false, Encoding.UTF8))
+            {
+                writer.Write(newJson);
+            }
         }
     }
 }

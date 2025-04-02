@@ -9,3 +9,14 @@ D:\GitHub\mici-restaurant\application\RestaurantWPF\Restaurant_Lib\obj\Debug\net
 D:\GitHub\mici-restaurant\application\RestaurantWPF\Restaurant_Lib\obj\Debug\net8.0\refint\Restaurant_Lib.dll
 D:\GitHub\mici-restaurant\application\RestaurantWPF\Restaurant_Lib\obj\Debug\net8.0\Restaurant_Lib.pdb
 D:\GitHub\mici-restaurant\application\RestaurantWPF\Restaurant_Lib\obj\Debug\net8.0\ref\Restaurant_Lib.dll
+D:\Documents and Settings\Dokumentumok\GitHub\mici-restaurant\application\RestaurantWPF\Restaurant_Lib\bin\Debug\net8.0\Restaurant_Lib.deps.json
+D:\Documents and Settings\Dokumentumok\GitHub\mici-restaurant\application\RestaurantWPF\Restaurant_Lib\bin\Debug\net8.0\Restaurant_Lib.dll
+D:\Documents and Settings\Dokumentumok\GitHub\mici-restaurant\application\RestaurantWPF\Restaurant_Lib\bin\Debug\net8.0\Restaurant_Lib.pdb
+D:\Documents and Settings\Dokumentumok\GitHub\mici-restaurant\application\RestaurantWPF\Restaurant_Lib\obj\Debug\net8.0\Restaurant_Lib.GeneratedMSBuildEditorConfig.editorconfig
+D:\Documents and Settings\Dokumentumok\GitHub\mici-restaurant\application\RestaurantWPF\Restaurant_Lib\obj\Debug\net8.0\Restaurant_Lib.AssemblyInfoInputs.cache
+D:\Documents and Settings\Dokumentumok\GitHub\mici-restaurant\application\RestaurantWPF\Restaurant_Lib\obj\Debug\net8.0\Restaurant_Lib.AssemblyInfo.cs
+D:\Documents and Settings\Dokumentumok\GitHub\mici-restaurant\application\RestaurantWPF\Restaurant_Lib\obj\Debug\net8.0\Restaurant_Lib.csproj.CoreCompileInputs.cache
+D:\Documents and Settings\Dokumentumok\GitHub\mici-restaurant\application\RestaurantWPF\Restaurant_Lib\obj\Debug\net8.0\Restaurant_Lib.dll
+D:\Documents and Settings\Dokumentumok\GitHub\mici-restaurant\application\RestaurantWPF\Restaurant_Lib\obj\Debug\net8.0\refint\Restaurant_Lib.dll
+D:\Documents and Settings\Dokumentumok\GitHub\mici-restaurant\application\RestaurantWPF\Restaurant_Lib\obj\Debug\net8.0\Restaurant_Lib.pdb
+D:\Documents and Settings\Dokumentumok\GitHub\mici-restaurant\application\RestaurantWPF\Restaurant_Lib\obj\Debug\net8.0\ref\Restaurant_Lib.dll

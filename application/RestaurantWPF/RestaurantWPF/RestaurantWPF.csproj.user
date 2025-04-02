@@ -13,9 +13,6 @@
     <Compile Update="RendelesWindow.xaml.cs">
       <SubType>Code</SubType>
     </Compile>
-    <Compile Update="SzamlaWindow.xaml.cs">
-      <SubType>Code</SubType>
-    </Compile>
   </ItemGroup>
   <ItemGroup>
     <Page Update="FoglalasWindow.xaml">
@@ -25,9 +22,6 @@
       <SubType>Designer</SubType>
     </Page>
     <Page Update="RendelesWindow.xaml">
-      <SubType>Designer</SubType>
-    </Page>
-    <Page Update="SzamlaWindow.xaml">
       <SubType>Designer</SubType>
     </Page>
   </ItemGroup>

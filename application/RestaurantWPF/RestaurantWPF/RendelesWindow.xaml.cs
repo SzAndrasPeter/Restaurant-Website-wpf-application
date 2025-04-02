@@ -164,7 +164,7 @@ namespace RestaurantWPF
                                 order.Desszertek[desszertek.ElementAtOrDefault(2)?.Nev] = (int)slider_desszert3.Value;
 
                             Order.SaveOrder(order);
-                            MessageBox.Show($"A rendelés megtörtént a következő email címmel: {email}\nRendelést pincéreink hamarosan felszolgálják", "Rendelés megtörtént", MessageBoxButton.OK, MessageBoxImage.Information);
+                            MessageBox.Show($"A rendelés megtörtént a következő email címmel: {email}\nRendelését pincéreink hamarosan felszolgálják", "Rendelés megtörtént", MessageBoxButton.OK, MessageBoxImage.Information);
                         }
                         else
                         {
@@ -183,7 +183,6 @@ namespace RestaurantWPF
             }
             else
             {
-                // Ha a reservation.json fájl nem létezik
                 MessageBox.Show("A foglalásokat tartalmazó fájl nem található.", "Nem létező fájl", MessageBoxButton.OK, MessageBoxImage.Error);
             }
         }

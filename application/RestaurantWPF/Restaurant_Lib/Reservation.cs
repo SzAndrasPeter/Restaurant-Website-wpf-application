@@ -1,4 +1,5 @@
 ﻿using System.IO;
+using System.Text;
 using System.Text.Json;
 
 namespace Restaurant_Lib
@@ -80,6 +81,10 @@ namespace Restaurant_Lib
             }
 
             string newJson = JsonSerializer.Serialize(reservations, new JsonSerializerOptions { WriteIndented = true });
+            using (StreamWriter writer = new StreamWriter("reservation.json", false, Encoding.UTF8))
+            {
+                writer.Write(newJson);
+            }
             File.WriteAllText("reservation.json", newJson);
 
             return true;
