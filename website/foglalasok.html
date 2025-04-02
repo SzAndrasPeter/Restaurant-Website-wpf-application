@@ -1,50 +1,53 @@
 <!DOCTYPE html>
-<html lang="hu" class="h-full">
+<html lang="hu">
+
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Mici kifőzdéje - Éttermünk</title>
-    <!-- Tailwind CSS CDN -->
-    <script src="https://cdn.tailwindcss.com"></script>
-    <!-- Font Awesome -->
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
-    <style>
-        body {
-            display: flex;
-            flex-direction: column;
-            min-height: 100vh;
-        }
-        main {
-            flex: 1;
-        }
-    </style>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mici kifőzdéje</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script src="./forras/slideshow.js"></script>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+  <link rel="stylesheet" href="style.css">
+
 </head>
+
 <body class="h-full bg-amber-50 text-gray-800 flex flex-col">
-    <header class="bg-red-900 text-white shadow-lg border-b-2 border-red-900">
-        <div class="container mx-auto px-6 py-4">
-            <div class="flex items-center">
-                <div class="w-24 flex-shrink-0">
-                    <img src="./forras/cici_logo_small.png" alt="Étterem logó" class="h-24">
-                </div>
+  <header class="bg-red-900 text-white shadow-lg border-b-2 border-red-900">
+    <div class="container mx-auto px-6 py-4">
+      <div class="flex items-center justify-between">
+        <div class="flex items-center">
+          <div class="w-16 md:w-24 flex-shrink-0">
+            <img src="./forras/cici_logo_small.png" alt="Étterem logó" class="h-16 md:h-24">
+          </div>
 
-                <h1 class="text-3xl font-bold text-amber-200 font-serif text-center flex-grow px-4">
-                    Mici kifőzdéje - Foglalás
-                </h1>
-
-                <nav class="hidden md:flex space-x-8 w-24 flex-shrink-0 justify-end">
-                    <a href="index.html" class="hover:text-amber-200 font-medium">Kezdőlap</a>
-                    <a href="etlap.html" class="hover:text-amber-200 font-medium">Étlap</a>
-                    <a href="foglalasok.html" class="hover:text-amber-200 font-medium">Asztalfoglalás</a>
-                </nav>
-
-                <div class="md:hidden flex-shrink-0">
-                    <button class="mobile-menu-button">
-                        <i class="fas fa-bars text-2xl"></i>
-                    </button>
-                </div>
-            </div>
+          <h1 class="text-xl md:text-3xl font-bold text-amber-200 font-serif ml-2 md:ml-4">
+            Mici kifőzdéje
+          </h1>
         </div>
-      </header>
+
+        <nav class="hidden md:flex space-x-6">
+          <a href="index.html" class="hover:text-amber-200 font-medium">Kezdőlap</a>
+          <a href="etlap.html" class="hover:text-amber-200 font-medium">Étlap</a>
+          <a href="foglalasok.html" class="hover:text-amber-200 font-medium">Asztalfoglalás</a>
+        </nav>
+
+        <div class="md:hidden">
+          <button id="mobileMenuButton" class="text-white focus:outline-none">
+            <i class="fas fa-bars text-2xl"></i>
+          </button>
+        </div>
+      </div>
+      
+      <div id="mobileMenu" class="mobile-menu mt-4 md:hidden">
+        <div class="flex flex-col space-y-3">
+          <a href="index.html" class="block py-2 hover:text-amber-200 font-medium border-b border-red-700">Kezdőlap</a>
+          <a href="etlap.html" class="block py-2 hover:text-amber-200 font-medium border-b border-red-700">Étlap</a>
+          <a href="foglalasok.html" class="block py-2 hover:text-amber-200 font-medium border-b border-red-700">Asztalfoglalás</a>
+        </div>
+      </div>
+    </div>
+  </header>
 
     <main class="flex-grow container mx-auto px-6 py-12">
         <div class="max-w-md mx-auto bg-white p-8 rounded-lg shadow-md">
@@ -102,6 +105,17 @@
 </body>
 <script>
 
+    
+
+    // Mobil menü kezelése
+    document.addEventListener('DOMContentLoaded', function() {
+      const mobileMenuButton = document.getElementById('mobileMenuButton');
+      const mobileMenu = document.getElementById('mobileMenu');
+      
+      mobileMenuButton.addEventListener('click', function() {
+        mobileMenu.classList.toggle('active');
+      });
+    });
 
     document.addEventListener('DOMContentLoaded', function() {
     const datumInput = document.getElementById('foglalas-datum');
