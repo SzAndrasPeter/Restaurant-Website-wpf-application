@@ -1,0 +1,48 @@
+.mobile-menu {
+    display: none;
+  }
+  
+  .mobile-menu.active {
+    display: block;
+  }
+  .slideshow-container {
+    position: relative;
+    width: 100%;
+    height: 64vh;
+    max-height: 600px;
+    overflow: hidden;
+  }
+  
+  .slide {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    opacity: 0;
+    transition: opacity 1s ease-in-out;
+    background-size: cover;
+    background-position: center;
+  }
+  
+  .slide.active {
+    opacity: 1;
+  }
+  
+  .slide-content {
+    position: absolute;
+    bottom: 40px;
+    left: 0;
+    right: 0;
+    text-align: center;
+    color: white;
+    background-color: rgba(109, 26, 26, 0.7);
+    padding: 20px;
+    max-width: 80%;
+    margin: 0 auto;
+    border-radius: 8px;
+  }
+  
+  @media (max-width: 768px) {
+    .slideshow-container {
+      height: 40vh;
+    }
+  }
