@@ -104,10 +104,6 @@
 
 </body>
 <script>
-
-    
-
-    // Mobil menü kezelése
     document.addEventListener('DOMContentLoaded', function() {
       const mobileMenuButton = document.getElementById('mobileMenuButton');
       const mobileMenu = document.getElementById('mobileMenu');
@@ -138,6 +134,39 @@
 
     datumInput.min = maiDatumFormazott;
     
+});
+
+
+document.addEventListener("DOMContentLoaded", function() {
+    const form = document.querySelector("form");
+
+    form.addEventListener("submit", function(event) {
+        event.preventDefault();
+
+        const formData = {
+            Date: document.querySelector('input[type="date"]').value,
+            Time: document.querySelector('input[type="time"]').value,
+            Email: document.querySelector('input[type="email"]').value,
+            Phone: document.querySelector('input[type="tel"]').value,
+            PeopleCount: document.querySelector('input[type="number"]').value
+        };
+
+        fetch("http://localhost:3000/api/foglalas", {
+            method: "POST",
+            headers: {
+                "Content-Type": "application/json"
+            },
+            body: JSON.stringify(formData)
+        })
+        .then(response => response.json())
+        .then(data => {
+            alert(data.message);
+        })
+        .catch(error => {
+            console.error("Hiba történt:", error);
+            alert("Nem sikerült elmenteni a foglalást.");
+        });
+    });
 });
 </script>
 
