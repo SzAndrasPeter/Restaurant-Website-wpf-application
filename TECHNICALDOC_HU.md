@@ -1,6 +1,5 @@
 # FEJLESZTŐI DOKUMENTÁCIÓ
 
-***
 
 ## RENDSZERARCHITEKTÚRA
 
@@ -10,7 +9,6 @@ Az alkalmazás egy *WPF (Windows Presentation Foundation)* alapú asztali alkalm
 - **Model (Adatmodell)**: Az alkalmazás által kezelt adatok, például a foglalások és rendelések.
 - **ViewModel (Nézetmodell)**: Az üzleti logika, amely a View és a Model között közvetít.
 
-***
 
 ## TECHNOLÓGIÁK
 
@@ -18,7 +16,6 @@ Az alkalmazás egy *WPF (Windows Presentation Foundation)* alapú asztali alkalm
 - **Felhasznált könyvtárak**: Newtonsoft.Json (JSON fájlkezeléshez)
 - **Adatkezelés**: JSON fájlban tárolt adatok
 
-***
 
 ## FŐ FUNKCIÓK
 
@@ -36,7 +33,6 @@ Az alkalmazás egy *WPF (Windows Presentation Foundation)* alapú asztali alkalm
 - Számlák generálása és megjelenítése
 - Több számla összevonása
 
-***
 
 ## ADATKEZELÉS
 
@@ -52,7 +48,6 @@ Az adatok JSON fájlokban tárolódnak. Példa egy foglalásra:
 }
 ```
 
-***
 
 ## HIBAKEZELÉS
 
