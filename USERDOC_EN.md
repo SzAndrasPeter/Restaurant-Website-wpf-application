@@ -1,13 +1,11 @@
 # 3. Mici kifőzdéje®
 
-***
 
 ## INTRODUCTION
 The application is an interactive restaurant system that allows users
 to reserve a table, place orders, manage receipts, and exit the program.
 The application starts with a main menu from which the individual functions are accessible.
 
-***
 
 ## MAIN MENU
 The main menu is the application's home screen, which contains the following elements:
@@ -22,7 +20,6 @@ The main menu is the application's home screen, which contains the following ele
 
 Users can navigate between the individual menu items with the mouse.
 
-***
 
 ## TABLE RESERVATION
 The reservation system allows users to reserve tables in advance at the restaurant. The process is as follows:
@@ -38,7 +35,6 @@ The reservation system allows users to reserve tables in advance at the restaura
 Cancel reservations is located on the right side of the screen.
 Here, users can cancel their reservations by entering their email address.
 
-***
 
 ## ORDERING
 The restaurant application also includes an ordering system that allows you to select traditional Hungarian dishes and then place your order.
@@ -49,7 +45,6 @@ The ordering process:
 3. **Set quantity**: You can set the desired quantity to order by adjusting the slider (0 - 8).
 4. **Place order**: After the summary, the system saves the order and sends a confirmation.
 
-***
 
 ## BILLING
 Users can view and pay their invoices here:
@@ -58,12 +53,10 @@ Users can view and pay their invoices here:
 3. **Payment**: The receipt is paid by clicking the *OK* button.
 4. **Payment Confirmation**: After a successful transaction, the invoice is closed.
 
-***
 
 ## EXIT
 Users can close the application using the *Kilépés* button.
 
-***
 
 ### SUMMARY
 This application offers a complete restaurant management system that makes it easy for customers to book tables, order and pay.
