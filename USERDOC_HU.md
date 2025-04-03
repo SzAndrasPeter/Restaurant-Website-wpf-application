@@ -27,7 +27,7 @@ A foglalási rendszer lehetővé teszi, hogy a felhasználók előre lefoglaljá
 
 1. **Kapcsolati adatok megadása**: A foglalás megerősítéséhez a felhasználó megadja az e-mail címét és telefonszámát.
 2. **Dátum és idő kiválasztása**: A felhasználó egy naptár és időpont választó segítségével meghatározza a foglalás időpontját (pl. "2025.04.10. 18:00").
-> ! Az étterem csak 30 nappal előre fogad asztalfoglalásokat !
+> ! Az étterem maximum 30 nappal előre fogad asztalfoglalásokat !
 3. **Vendégek száma**: A foglalás hány főre szól.
 4. **Mentés**: A rendszer ellenőrzi, hogy az adott időpontra van-e már foglalás ugyanazzal az e-mail címmel vagy telefonszámmal.
 5. **Visszaigazolás**: Ha a foglalás sikeres, egy üzenet jelenik meg, és a rendszer elmenti az adatokat egy JSON fájlba.
