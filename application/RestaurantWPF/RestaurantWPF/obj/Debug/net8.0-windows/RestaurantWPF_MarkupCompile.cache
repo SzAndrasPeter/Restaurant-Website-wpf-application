@@ -4,17 +4,17 @@
 winexe
 C#
 .cs
-E:\git\mici-restaurant\application\RestaurantWPF\RestaurantWPF\obj\Debug\net8.0-windows\
+D:\GitHub\mici-restaurant\application\RestaurantWPF\RestaurantWPF\obj\Debug\net8.0-windows\
 RestaurantWPF
 none
 false
 TRACE;DEBUG;NET;NET8_0;NETCOREAPP
-E:\git\mici-restaurant\application\RestaurantWPF\RestaurantWPF\App.xaml
+D:\GitHub\mici-restaurant\application\RestaurantWPF\RestaurantWPF\App.xaml
 3-358911432
 
 6-1899308583
-199-1786719551
+199-485910186
 FoglalasWindow.xaml;MainWindow.xaml;RendelesWindow.xaml;
 
-True
+False
 
