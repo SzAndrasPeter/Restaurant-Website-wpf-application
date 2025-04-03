@@ -58,4 +58,8 @@ Az adatok JSON fájlokban tárolódnak. Példa egy foglalásra:
 
 Ezzel a fejlesztői dokumentáció átfogó képet ad az alkalmazás belső működéséről és további fejlesztési lehetőségekről.
 
+Képek forrása:
+- https://www.magyaros-etterem.hu/heti-menue
+- https://diningcity.hu/magyaros-etterem-budapest
+
 MENŐ BOHÓCOK - 2025.04.03.
