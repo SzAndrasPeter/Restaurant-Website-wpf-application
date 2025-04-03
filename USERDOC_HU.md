@@ -1,13 +1,12 @@
 # 3. Mici kifőzdéje®
 
-***
+
 
 ## ISMERTETŐ
 Az alkalmazás egy interaktív éttermi rendszer, amely lehetővé teszi a felhasználók számára,
 hogy asztalt foglaljanak, rendeléseket adjanak le, számlákat kezeljenek, és kilépjenek a programból.
 Az alkalmazás egy főmenüvel indul, amelyből az egyes funkciók elérhetők.
 
-***
 
 ## FŐMENÜ
 A főmenü az alkalmazás kezdőképernyője, amely a következő elemeket tartalmazza:
@@ -22,7 +21,6 @@ A főmenü az alkalmazás kezdőképernyője, amely a következő elemeket tarta
 
 A felhasználók az egérrel navigálhatnak az egyes menüpontok között.
 
-***
 
 ## ASZTALFOGLALÁS
 A foglalási rendszer lehetővé teszi, hogy a felhasználók előre lefoglalják az étterem asztalait. A folyamat a következőképpen zajlik:
@@ -37,7 +35,6 @@ A foglalási rendszer lehetővé teszi, hogy a felhasználók előre lefoglaljá
 Foglalások törlése a képernyő jobb oldalán található.
 Itt a felhasználók törölhetik a foglalásukat az e-mail címük megadásával.
 
-***
 
 ## RENDELÉS
 Az éttermi alkalmazás rendelési rendszert is tartalmaz, amely lehetővé teszi a magyaros ételek kiválasztását, majd a rendelés leadását.
@@ -48,7 +45,6 @@ A rendelési folyamat:
 3. **Mennyiség beállítása**: A csúszka állításával megadhatjuk a rendelni kívánt mennyiséget (0 - 8).
 4. **Rendelés leadása**: Az összesítés után a rendelést menti a rendszer és visszaigazolást küld.
 
-***
 
 ## SZÁMLÁZÁS
 A felhasználók itt tekinthetik meg és fizethetik ki a számláikat:
@@ -57,12 +53,10 @@ A felhasználók itt tekinthetik meg és fizethetik ki a számláikat:
 3. **Kifizetés**: Az *OK* gombra kattintva kfiizetjük a számlát.
 4. **Fizetés visszaigazolása**: A sikeres tranzakció után a számla lezárásra kerül.
 
-***
 
 ## KILÉPÉS
 A felhasználók a *Kilépés* gomb segítségével bezárhatják az alkalmazást.
 
-***
 
 ### ÖSSZEGZÉS
 Ez az alkalmazás egy teljes körű éttermi menedzsment rendszert kínál, amely megkönnyíti az ügyfelek számára az asztalfoglalást, rendelést és számlázást.
