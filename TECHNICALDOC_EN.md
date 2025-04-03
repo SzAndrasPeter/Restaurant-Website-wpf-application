@@ -1,6 +1,5 @@
 # TECHNICAL DOCUMENTATION
 
-***
 
 ## SYSTEM ARCHITECTURE
 
@@ -10,7 +9,6 @@ The application is a *WPF (Windows Presentation Foundation)* based desktop appli
 - **Model**: The data handled by the application, such as reservations and orders.
 - **ViewModel**: The business logic that mediates between the View and the Model.
 
-***
 
 ## TECHNOLOGIES
 
@@ -18,7 +16,6 @@ The application is a *WPF (Windows Presentation Foundation)* based desktop appli
 - **Libraries used**: Newtonsoft.Json (for JSON file management)
 - **Data management**: Data stored in JSON file
 
-***
 
 ## MAIN FUNCTIONS
 
@@ -36,7 +33,6 @@ The application is a *WPF (Windows Presentation Foundation)* based desktop appli
 - Generate and display invoices
 - Merge multiple invoices
 
-***
 
 ## DATA MANAGEMENT
 
@@ -52,7 +48,6 @@ Data is stored in JSON files. Example of a reservation:
 }
 ```
 
-***
 
 ## ERROR HANDLING
 
