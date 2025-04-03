@@ -58,4 +58,8 @@ Data is stored in JSON files. Example of a reservation:
 
 This developer documentation provides a comprehensive overview of the internal workings of the application and further development options.
 
+Image sources:
+- https://www.magyaros-etterem.hu/heti-menue
+- https://diningcity.hu/magyaros-etterem-budapest
+
 MENŐ BOHÓCOK - 2025.04.03.
