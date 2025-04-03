@@ -62,8 +62,11 @@ Users can close the application using the *Kilépés* button.
 This application offers a complete restaurant management system that makes it easy for customers to book tables, order and pay.
 The simple interface and interactive features ensure a user-friendly experience.
 
-
 If you have any questions, please contact our staff on our *website*!
+
+Image sources:
+- https://www.magyaros-etterem.hu/heti-menue
+- https://diningcity.hu/magyaros-etterem-budapest
 
 Enjoy your meal and have fun:
 MENŐ BOHÓCOK - 2025.04.03.
