@@ -56,3 +56,32 @@ D:\Documents and Settings\Dokumentumok\GitHub\mici-restaurant\application\Restau
 D:\Documents and Settings\Dokumentumok\GitHub\mici-restaurant\application\RestaurantWPF\RestaurantWPF\bin\Debug\net8.0-windows\Restaurant_Lib.pdb
 D:\Documents and Settings\Dokumentumok\GitHub\mici-restaurant\application\RestaurantWPF\RestaurantWPF\obj\Debug\net8.0-windows\RestaurantWPF.csproj.AssemblyReference.cache
 D:\Documents and Settings\Dokumentumok\GitHub\mici-restaurant\application\RestaurantWPF\RestaurantWPF\obj\Debug\net8.0-windows\Restaura.54C27C11.Up2Date
+D:\!Dokumentumok\GitHub\mici-restaurant\application\RestaurantWPF\RestaurantWPF\bin\Debug\net8.0-windows\etelek.txt
+D:\!Dokumentumok\GitHub\mici-restaurant\application\RestaurantWPF\RestaurantWPF\bin\Debug\net8.0-windows\RestaurantWPF.exe
+D:\!Dokumentumok\GitHub\mici-restaurant\application\RestaurantWPF\RestaurantWPF\bin\Debug\net8.0-windows\RestaurantWPF.deps.json
+D:\!Dokumentumok\GitHub\mici-restaurant\application\RestaurantWPF\RestaurantWPF\bin\Debug\net8.0-windows\RestaurantWPF.runtimeconfig.json
+D:\!Dokumentumok\GitHub\mici-restaurant\application\RestaurantWPF\RestaurantWPF\bin\Debug\net8.0-windows\RestaurantWPF.dll
+D:\!Dokumentumok\GitHub\mici-restaurant\application\RestaurantWPF\RestaurantWPF\bin\Debug\net8.0-windows\RestaurantWPF.pdb
+D:\!Dokumentumok\GitHub\mici-restaurant\application\RestaurantWPF\RestaurantWPF\bin\Debug\net8.0-windows\Restaurant_Lib.dll
+D:\!Dokumentumok\GitHub\mici-restaurant\application\RestaurantWPF\RestaurantWPF\bin\Debug\net8.0-windows\Restaurant_Lib.pdb
+D:\!Dokumentumok\GitHub\mici-restaurant\application\RestaurantWPF\RestaurantWPF\obj\Debug\net8.0-windows\RestaurantWPF.csproj.AssemblyReference.cache
+D:\!Dokumentumok\GitHub\mici-restaurant\application\RestaurantWPF\RestaurantWPF\obj\Debug\net8.0-windows\FoglalasWindow.g.cs
+D:\!Dokumentumok\GitHub\mici-restaurant\application\RestaurantWPF\RestaurantWPF\obj\Debug\net8.0-windows\MainWindow.g.cs
+D:\!Dokumentumok\GitHub\mici-restaurant\application\RestaurantWPF\RestaurantWPF\obj\Debug\net8.0-windows\RendelesWindow.g.cs
+D:\!Dokumentumok\GitHub\mici-restaurant\application\RestaurantWPF\RestaurantWPF\obj\Debug\net8.0-windows\App.g.cs
+D:\!Dokumentumok\GitHub\mici-restaurant\application\RestaurantWPF\RestaurantWPF\obj\Debug\net8.0-windows\RestaurantWPF_MarkupCompile.cache
+D:\!Dokumentumok\GitHub\mici-restaurant\application\RestaurantWPF\RestaurantWPF\obj\Debug\net8.0-windows\RestaurantWPF_MarkupCompile.lref
+D:\!Dokumentumok\GitHub\mici-restaurant\application\RestaurantWPF\RestaurantWPF\obj\Debug\net8.0-windows\FoglalasWindow.baml
+D:\!Dokumentumok\GitHub\mici-restaurant\application\RestaurantWPF\RestaurantWPF\obj\Debug\net8.0-windows\MainWindow.baml
+D:\!Dokumentumok\GitHub\mici-restaurant\application\RestaurantWPF\RestaurantWPF\obj\Debug\net8.0-windows\RendelesWindow.baml
+D:\!Dokumentumok\GitHub\mici-restaurant\application\RestaurantWPF\RestaurantWPF\obj\Debug\net8.0-windows\RestaurantWPF.g.resources
+D:\!Dokumentumok\GitHub\mici-restaurant\application\RestaurantWPF\RestaurantWPF\obj\Debug\net8.0-windows\RestaurantWPF.GeneratedMSBuildEditorConfig.editorconfig
+D:\!Dokumentumok\GitHub\mici-restaurant\application\RestaurantWPF\RestaurantWPF\obj\Debug\net8.0-windows\RestaurantWPF.AssemblyInfoInputs.cache
+D:\!Dokumentumok\GitHub\mici-restaurant\application\RestaurantWPF\RestaurantWPF\obj\Debug\net8.0-windows\RestaurantWPF.AssemblyInfo.cs
+D:\!Dokumentumok\GitHub\mici-restaurant\application\RestaurantWPF\RestaurantWPF\obj\Debug\net8.0-windows\RestaurantWPF.csproj.CoreCompileInputs.cache
+D:\!Dokumentumok\GitHub\mici-restaurant\application\RestaurantWPF\RestaurantWPF\obj\Debug\net8.0-windows\Restaura.54C27C11.Up2Date
+D:\!Dokumentumok\GitHub\mici-restaurant\application\RestaurantWPF\RestaurantWPF\obj\Debug\net8.0-windows\RestaurantWPF.dll
+D:\!Dokumentumok\GitHub\mici-restaurant\application\RestaurantWPF\RestaurantWPF\obj\Debug\net8.0-windows\refint\RestaurantWPF.dll
+D:\!Dokumentumok\GitHub\mici-restaurant\application\RestaurantWPF\RestaurantWPF\obj\Debug\net8.0-windows\RestaurantWPF.pdb
+D:\!Dokumentumok\GitHub\mici-restaurant\application\RestaurantWPF\RestaurantWPF\obj\Debug\net8.0-windows\RestaurantWPF.genruntimeconfig.cache
+D:\!Dokumentumok\GitHub\mici-restaurant\application\RestaurantWPF\RestaurantWPF\obj\Debug\net8.0-windows\ref\RestaurantWPF.dll

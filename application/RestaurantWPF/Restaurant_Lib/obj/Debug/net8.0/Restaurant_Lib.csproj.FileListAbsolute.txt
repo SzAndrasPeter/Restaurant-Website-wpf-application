@@ -20,3 +20,14 @@ D:\Documents and Settings\Dokumentumok\GitHub\mici-restaurant\application\Restau
 D:\Documents and Settings\Dokumentumok\GitHub\mici-restaurant\application\RestaurantWPF\Restaurant_Lib\obj\Debug\net8.0\refint\Restaurant_Lib.dll
 D:\Documents and Settings\Dokumentumok\GitHub\mici-restaurant\application\RestaurantWPF\Restaurant_Lib\obj\Debug\net8.0\Restaurant_Lib.pdb
 D:\Documents and Settings\Dokumentumok\GitHub\mici-restaurant\application\RestaurantWPF\Restaurant_Lib\obj\Debug\net8.0\ref\Restaurant_Lib.dll
+D:\!Dokumentumok\GitHub\mici-restaurant\application\RestaurantWPF\Restaurant_Lib\bin\Debug\net8.0\Restaurant_Lib.deps.json
+D:\!Dokumentumok\GitHub\mici-restaurant\application\RestaurantWPF\Restaurant_Lib\bin\Debug\net8.0\Restaurant_Lib.dll
+D:\!Dokumentumok\GitHub\mici-restaurant\application\RestaurantWPF\Restaurant_Lib\bin\Debug\net8.0\Restaurant_Lib.pdb
+D:\!Dokumentumok\GitHub\mici-restaurant\application\RestaurantWPF\Restaurant_Lib\obj\Debug\net8.0\Restaurant_Lib.GeneratedMSBuildEditorConfig.editorconfig
+D:\!Dokumentumok\GitHub\mici-restaurant\application\RestaurantWPF\Restaurant_Lib\obj\Debug\net8.0\Restaurant_Lib.AssemblyInfoInputs.cache
+D:\!Dokumentumok\GitHub\mici-restaurant\application\RestaurantWPF\Restaurant_Lib\obj\Debug\net8.0\Restaurant_Lib.AssemblyInfo.cs
+D:\!Dokumentumok\GitHub\mici-restaurant\application\RestaurantWPF\Restaurant_Lib\obj\Debug\net8.0\Restaurant_Lib.csproj.CoreCompileInputs.cache
+D:\!Dokumentumok\GitHub\mici-restaurant\application\RestaurantWPF\Restaurant_Lib\obj\Debug\net8.0\Restaurant_Lib.dll
+D:\!Dokumentumok\GitHub\mici-restaurant\application\RestaurantWPF\Restaurant_Lib\obj\Debug\net8.0\refint\Restaurant_Lib.dll
+D:\!Dokumentumok\GitHub\mici-restaurant\application\RestaurantWPF\Restaurant_Lib\obj\Debug\net8.0\Restaurant_Lib.pdb
+D:\!Dokumentumok\GitHub\mici-restaurant\application\RestaurantWPF\Restaurant_Lib\obj\Debug\net8.0\ref\Restaurant_Lib.dll

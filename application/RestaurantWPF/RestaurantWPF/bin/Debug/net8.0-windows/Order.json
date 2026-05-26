@@ -88,5 +88,37 @@
     "Levesek": {},
     "Foetelek": {},
     "Desszertek": {}
+  },
+  {
+    "Email": "pelda22@gmail.com",
+    "Kenyerlangosok": {
+      "Sonk\u00E1s": 4,
+      "Juht\u00FAr\u00F3s": 3,
+      "Szalonn\u00E1s": 6
+    },
+    "Eloetelek": {
+      "Hortob\u00E1gyi palacsinta": 3,
+      "Vel\u0151s pir\u00EDt\u00F3s": 2,
+      "Hideg libam\u00E1j zs\u00EDrj\u00E1ban": 2
+    },
+    "Levesek": {
+      "Fokhagymakr\u00E9m leves": 2,
+      "Csirke h\u00FAsleves": 2,
+      "K\u00E1posztaleves": 1
+    },
+    "Foetelek": {
+      "Paprik\u00E1s csirke vajas nokedlivel": 3
+    },
+    "Desszertek": {}
+  },
+  {
+    "Email": "pelda22@gmail.com",
+    "Kenyerlangosok": {
+      "Sonk\u00E1s": 1
+    },
+    "Eloetelek": {},
+    "Levesek": {},
+    "Foetelek": {},
+    "Desszertek": {}
   }
 ]
